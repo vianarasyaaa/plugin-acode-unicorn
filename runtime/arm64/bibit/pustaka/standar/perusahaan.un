@@ -1,0 +1,348 @@
+# perusahaan: AI dari nol bergaya kantor, banyak lapisan. butuh desimal asli (:desimal[]:).
+# lapisan pertama = karyawan, lapisan tengah = manajer dan direktur, lapisan terakhir = CEO.
+# semua isi perusahaan ada di satu larik desimal: kepala (lapisan, beku, laju, undian, ukuran), bobot, nilai, teguran.
+:fungsi pf_n(:desimal[]: p, i):
+    :kembalikan: jadi_bulat(p[4 + i]);
+:tutup:
+:fungsi pf_jumlah_nilai(:desimal[]: p):
+    buat l = jadi_bulat(p[0]);
+    buat t = 0;
+    ulang i dari 0 sampai l:
+        ubah t = t + pf_n(p, i);
+    :tutup:
+    :kembalikan: t;
+:tutup:
+:fungsi pf_jumlah_bobot(:desimal[]: p):
+    buat l = jadi_bulat(p[0]);
+    buat t = 0;
+    ulang i dari 0 sampai l - 1:
+        ubah t = t + (pf_n(p, i) + 1) * pf_n(p, i + 1);
+    :tutup:
+    :kembalikan: t;
+:tutup:
+# awal bobot lapisan hubungan l (dari lapisan l ke l+1)
+:fungsi pf_w(:desimal[]: p, l):
+    buat o = 5 + jadi_bulat(p[0]);
+    ulang i dari 0 sampai l - 1:
+        ubah o = o + (pf_n(p, i) + 1) * pf_n(p, i + 1);
+    :tutup:
+    :kembalikan: o;
+:tutup:
+# jenis 1 = nilai keluar (setelah keputusan), 2 = nilai mentah, 3 = teguran. lapisan l = 0..L
+:fungsi pf_v(:desimal[]: p, jenis, l):
+    buat o = 5 + jadi_bulat(p[0]) + pf_jumlah_bobot(p) + (jenis - 1) * pf_jumlah_nilai(p);
+    ulang i dari 0 sampai l - 1:
+        ubah o = o + pf_n(p, i);
+    :tutup:
+    :kembalikan: o;
+:tutup:
+:fungsi :desimal: pf_mutlak(:desimal: x):
+    :jika x kurang dari 0.0:
+        :kembalikan: 0.0 - x;
+    :tutup:
+    :kembalikan: x;
+:tutup:
+:fungsi :desimal: pf_eksp(:desimal: x):
+    :jika x lebih dari 30.0:
+        ubah x = 30.0;
+    :tutup:
+    :jika x kurang dari 0.0 - 30.0:
+        ubah x = 0.0 - 30.0;
+    :tutup:
+    :desimal: kali = x * 1.44269504088896;
+    :desimal: setengah = 0.5;
+    :jika kali kurang dari 0.0:
+        ubah setengah = 0.0 - 0.5;
+    :tutup:
+    buat n = jadi_bulat(kali + setengah);
+    :desimal: r = x - jadi_desimal(n) * 0.693147180559945;
+    :desimal: suku = 1.0;
+    :desimal: jumlah = 1.0;
+    ulang i dari 1 sampai 14:
+        ubah suku = suku * r / jadi_desimal(i);
+        ubah jumlah = jumlah + suku;
+    :tutup:
+    :jika n lebih dari 0:
+        ulang i dari 1 sampai n:
+            ubah jumlah = jumlah * 2.0;
+        :tutup:
+    :tutup:
+    :jika n kurang dari 0:
+        ulang i dari 1 sampai 0 - n:
+            ubah jumlah = jumlah / 2.0;
+        :tutup:
+    :tutup:
+    :kembalikan: jumlah;
+:tutup:
+# tempat pilihan di ujung larik: 0 = aktivasi (0 softsign, 1 tanh, 2 sigmoid, 3 relu)
+:fungsi pf_ekstra(:desimal[]: p, k):
+    :kembalikan: 5 + jadi_bulat(p[0]) + pf_jumlah_bobot(p) + 3 * pf_jumlah_nilai(p) + k;
+:tutup:
+:fungsi pf_mode(:desimal[]: p):
+    :kembalikan: jadi_bulat(p[pf_ekstra(p, 0)]);
+:tutup:
+:fungsi :desimal: pf_aktif(:desimal: x, m):
+    :jika m sama dengan 1:
+        :desimal: e = pf_eksp(2.0 * x);
+        :kembalikan: (e - 1.0) / (e + 1.0);
+    :tutup:
+    :jika m sama dengan 2:
+        :kembalikan: 1.0 / (1.0 + pf_eksp(0.0 - x));
+    :tutup:
+    :jika m sama dengan 3:
+        :jika x kurang dari 0.0:
+            :kembalikan: x * 0.01;
+        :tutup:
+        :kembalikan: x;
+    :tutup:
+    :kembalikan: x / (1.0 + pf_mutlak(x));
+:tutup:
+# turunan dari nilai mentah z dan keluaran a
+:fungsi :desimal: pf_turunan(:desimal: z, :desimal: a, m):
+    :jika m sama dengan 1:
+        :kembalikan: 1.0 - a * a;
+    :tutup:
+    :jika m sama dengan 2:
+        :kembalikan: a * (1.0 - a);
+    :tutup:
+    :jika m sama dengan 3:
+        :jika z kurang dari 0.0:
+            :kembalikan: 0.01;
+        :tutup:
+        :kembalikan: 1.0;
+    :tutup:
+    :desimal: q = 1.0 + pf_mutlak(z);
+    :kembalikan: 1.0 / (q * q);
+:tutup:
+:fungsi :desimal: pf_undi(:desimal[]: p):
+    buat r = (jadi_bulat(p[3]) * 1103515245 + 12345) bitdan 2147483647;
+    ubah p[3] = jadi_desimal(r);
+    buat v = r - r / 2001 * 2001 - 1000;
+    :kembalikan: jadi_desimal(v) * 0.0008;
+:tutup:
+# buka perusahaan: ukuran = larik bulat [masuk, ..., keluar], lapisan = banyak ukuran dikurangi satu
+:fungsi :desimal[]: perusahaan_buka(ukuran, lapisan, biji):
+    buat nilai = 0;
+    buat bobot = 0;
+    ulang i dari 0 sampai lapisan:
+        ubah nilai = nilai + ukuran[i];
+    :tutup:
+    ulang i dari 0 sampai lapisan - 1:
+        ubah bobot = bobot + (ukuran[i] + 1) * ukuran[i + 1];
+    :tutup:
+    buat p = larik_desimal(5 + lapisan + bobot + 3 * nilai + 4 + 2 * bobot + 2);
+    ubah p[0] = jadi_desimal(lapisan);
+    ubah p[1] = 0.0;
+    ubah p[2] = 0.1;
+    ubah p[3] = jadi_desimal(biji);
+    ulang i dari 0 sampai lapisan:
+        ubah p[4 + i] = jadi_desimal(ukuran[i]);
+    :tutup:
+    buat a = pf_w(p, 0);
+    ulang i dari a sampai a + bobot - 1:
+        ubah p[i] = pf_undi(p);
+    :tutup:
+    ubah p[pf_ekstra(p, 2)] = 1.0;
+    ubah p[pf_ekstra(p, 3)] = 1.0;
+    :kembalikan: p;
+:tutup:
+:fungsi perusahaan_laju(:desimal[]: p, :desimal: laju):
+    ubah p[2] = laju;
+    :kembalikan: 0;
+:tutup:
+# kursus (fine-tuning): lapisan hubungan sebelum nomor ini dibekukan (0 = semua belajar)
+:fungsi perusahaan_bekukan(:desimal[]: p, sampai):
+    ubah p[1] = jadi_desimal(sampai);
+    :kembalikan: 0;
+:tutup:
+# kerja: masukan x mengalir dari karyawan ke atas sampai CEO. hasil CEO ada di perusahaan_hasil
+:fungsi perusahaan_kerja(:desimal[]: p, :desimal[]: x):
+    buat l = jadi_bulat(p[0]);
+    buat m = pf_mode(p);
+    buat a0 = pf_v(p, 1, 0);
+    ulang i dari 0 sampai pf_n(p, 0) - 1:
+        ubah p[a0 + i] = x[i];
+    :tutup:
+    ulang h dari 0 sampai l - 1:
+        buat masuk = pf_n(p, h);
+        buat keluar = pf_n(p, h + 1);
+        buat w = pf_w(p, h);
+        buat av = pf_v(p, 1, h);
+        buat bv = pf_v(p, 1, h + 1);
+        buat zv = pf_v(p, 2, h + 1);
+        ulang j dari 0 sampai keluar - 1:
+            :desimal: s = p[w + j * (masuk + 1) + masuk];
+            ulang i dari 0 sampai masuk - 1:
+                ubah s = s + p[w + j * (masuk + 1) + i] * p[av + i];
+            :tutup:
+            ubah p[zv + j] = s;
+            ubah p[bv + j] = pf_aktif(s, m);
+        :tutup:
+    :tutup:
+    :kembalikan: 0;
+:tutup:
+:fungsi :desimal: perusahaan_hasil(:desimal[]: p, j):
+    buat l = jadi_bulat(p[0]);
+    :kembalikan: p[pf_v(p, 1, l) + j];
+:tutup:
+# akar kuadrat (Newton) buat Adam
+:fungsi :desimal: pf_akar(:desimal: x):
+    :jika x kurang dari 0.0 atau x sama dengan 0.0:
+        :kembalikan: 0.0;
+    :tutup:
+    :desimal: t = 1.0;
+    :jika x lebih dari 1.0:
+        ubah t = x / 2.0;
+    :tutup:
+    ulang i dari 1 sampai 60:
+        ubah t = (t + x / t) / 2.0;
+    :tutup:
+    :kembalikan: t;
+:tutup:
+# satu langkah ubah bobot idx dengan teguran g. opt: 0 biasa, 1 momentum, 2 Adam. ob = awal catatan optimizer
+:fungsi pf_langkah(:desimal[]: p, idx, :desimal: g, opt, ob, bobot, :desimal: bp1, :desimal: bp2):
+    :jika opt sama dengan 0:
+        ubah p[idx] = p[idx] - p[2] * g;
+        :kembalikan: 0;
+    :tutup:
+    buat off = idx - (5 + jadi_bulat(p[0]));
+    buat mo = ob + off;
+    :jika opt sama dengan 1:
+        ubah p[mo] = 0.9 * p[mo] + g;
+        ubah p[idx] = p[idx] - p[2] * p[mo];
+        :kembalikan: 0;
+    :tutup:
+    buat vo = ob + bobot + off;
+    ubah p[mo] = 0.9 * p[mo] + 0.1 * g;
+    ubah p[vo] = 0.999 * p[vo] + 0.001 * g * g;
+    :desimal: mh = p[mo] / (1.0 - bp1);
+    :desimal: vh = p[vo] / (1.0 - bp2);
+    ubah p[idx] = p[idx] - p[2] * mh / (pf_akar(vh) + 0.00000001);
+    :kembalikan: 0;
+:tutup:
+# evaluasi kinerja: CEO ditegur sebesar selisihnya, teguran turun lewat manajer ke karyawan. hasilnya selisih kuadrat
+:fungsi :desimal: perusahaan_evaluasi(:desimal[]: p, :desimal[]: x, :desimal[]: target):
+    buat l = jadi_bulat(p[0]);
+    buat r = perusahaan_kerja(p, x);
+    buat m = pf_mode(p);
+    :desimal: galat = 0.0;
+    buat nk = pf_n(p, l);
+    buat dv = pf_v(p, 3, l);
+    buat av = pf_v(p, 1, l);
+    buat zv = pf_v(p, 2, l);
+    ulang j dari 0 sampai nk - 1:
+        :desimal: sel = p[av + j] - target[j];
+        ubah galat = galat + sel * sel;
+        ubah p[dv + j] = sel * pf_turunan(p[zv + j], p[av + j], m);
+    :tutup:
+    buat h = l - 1;
+    :selama h lebih dari 0:
+        buat n_atas = pf_n(p, h + 1);
+        buat n_ini = pf_n(p, h);
+        buat w = pf_w(p, h);
+        buat d_atas = pf_v(p, 3, h + 1);
+        buat d_ini = pf_v(p, 3, h);
+        buat z_ini = pf_v(p, 2, h);
+        buat a_ini = pf_v(p, 1, h);
+        ulang i dari 0 sampai n_ini - 1:
+            :desimal: s = 0.0;
+            ulang j dari 0 sampai n_atas - 1:
+                ubah s = s + p[w + j * (n_ini + 1) + i] * p[d_atas + j];
+            :tutup:
+            ubah p[d_ini + i] = s * pf_turunan(p[z_ini + i], p[a_ini + i], m);
+        :tutup:
+        ubah h = h - 1;
+    :tutup:
+    buat beku = jadi_bulat(p[1]);
+    buat opt = jadi_bulat(p[pf_ekstra(p, 1)]);
+    buat bobot = pf_jumlah_bobot(p);
+    buat ob = pf_ekstra(p, 4);
+    :desimal: bp1 = p[pf_ekstra(p, 2)];
+    :desimal: bp2 = p[pf_ekstra(p, 3)];
+    :jika opt sama dengan 2:
+        ubah bp1 = bp1 * 0.9;
+        ubah bp2 = bp2 * 0.999;
+        ubah p[pf_ekstra(p, 2)] = bp1;
+        ubah p[pf_ekstra(p, 3)] = bp2;
+    :tutup:
+    ulang g dari beku sampai l - 1:
+        buat masuk = pf_n(p, g);
+        buat keluar = pf_n(p, g + 1);
+        buat w = pf_w(p, g);
+        buat av2 = pf_v(p, 1, g);
+        buat dv2 = pf_v(p, 3, g + 1);
+        ulang j dari 0 sampai keluar - 1:
+            ulang i dari 0 sampai masuk - 1:
+                buat r5 = pf_langkah(p, w + j * (masuk + 1) + i, p[dv2 + j] * p[av2 + i], opt, ob, bobot, bp1, bp2);
+            :tutup:
+            buat r6 = pf_langkah(p, w + j * (masuk + 1) + masuk, p[dv2 + j], opt, ob, bobot, bp1, bp2);
+        :tutup:
+    :tutup:
+    :kembalikan: galat;
+:tutup:
+# banyak isi yang disimpan: kepala dan semua bobot
+:fungsi pf_isi_simpan(:desimal[]: p):
+    :kembalikan: 5 + jadi_bulat(p[0]) + pf_jumlah_bobot(p);
+:tutup:
+# simpan model ke berkas (tiap angka 16 huruf heksa). 1 kalau berhasil
+:fungsi perusahaan_simpan(:desimal[]: p, :standar:teks: jalur):
+    buat banyak = pf_isi_simpan(p);
+    buat h = larik(banyak * 2 + 4);
+    ulang i dari 0 sampai banyak - 1:
+        buat bit = desimal_ke_bit(p[i]);
+        ulang n dari 0 sampai 15:
+            buat d = (bit geserkanan ((15 - n) * 4)) bitdan 15;
+            buat huruf = 48 + d;
+            :jika d lebih dari 9:
+                ubah huruf = 87 + d;
+            :tutup:
+            buat r = simpan8(h + 8 + i * 16 + n, huruf);
+        :tutup:
+    :tutup:
+    buat r2 = simpan8(h + 8 + banyak * 16, 0);
+    :kembalikan: __simpan(jalur, h, 577);
+:tutup:
+:fungsi pf_baca_bit(h, i):
+    buat bit = 0;
+    ulang n dari 0 sampai 15:
+        buat c = muat8(h + 8 + i * 16 + n);
+        buat d = c - 48;
+        :jika c lebih dari 96:
+            ubah d = c - 87;
+        :tutup:
+        ubah bit = (bit geserkiri 4) bitatau d;
+    :tutup:
+    :kembalikan: bit;
+:tutup:
+# muat model dari berkas ke perusahaan yang ukurannya sama. 1 kalau cocok dan berhasil, 0 kalau berkas hilang atau beda ukuran
+:fungsi perusahaan_muat(:desimal[]: p, :standar:teks: jalur):
+    buat banyak = pf_isi_simpan(p);
+    buat h = __isi_berkas(jalur);
+    buat n = 0;
+    :selama muat8(h + 8 + n) bukan 0:
+        ubah n = n + 1;
+    :tutup:
+    :jika n bukan banyak * 16:
+        :kembalikan: 0;
+    :tutup:
+    :jika pf_baca_bit(h, 0) bukan desimal_ke_bit(p[0]):
+        :kembalikan: 0;
+    :tutup:
+    ulang i dari 0 sampai jadi_bulat(p[0]):
+        :jika pf_baca_bit(h, 4 + i) bukan desimal_ke_bit(p[4 + i]):
+            :kembalikan: 0;
+        :tutup:
+    :tutup:
+    ulang i dari 0 sampai banyak - 1:
+        ubah p[i] = bit_ke_desimal(pf_baca_bit(h, i));
+    :tutup:
+    :kembalikan: 1;
+:tutup:
+:fungsi perusahaan_aktivasi(:desimal[]: p, jenis):
+    ubah p[pf_ekstra(p, 0)] = jadi_desimal(jenis);
+    :kembalikan: 0;
+:tutup:
+:fungsi perusahaan_optimasi(:desimal[]: p, jenis):
+    ubah p[pf_ekstra(p, 1)] = jadi_desimal(jenis);
+    :kembalikan: 0;
+:tutup:

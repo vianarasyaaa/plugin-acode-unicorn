@@ -1,0 +1,2259 @@
+{
+  "format": "vieunicorn-offline-runtime",
+  "format_version": 1,
+  "plugin_version": "1.8.1",
+  "architecture": "aarch64",
+  "elf": {
+    "class": 64,
+    "endianness": "little",
+    "machine": 183,
+    "type": 2,
+    "static": true
+  },
+  "source": {
+    "repository": "https://github.com/vianarasyaaa/VieUnicorn-.git",
+    "commit": "1bca92fe64ff06087b3db13b634b785c75bd457a",
+    "compiler_source": "arm64/bibit/sumber.un",
+    "compiler_seed": "arm64/bibit/viesya-mini.elf",
+    "compiler_seed_sha256": "de2e522ae8ca204d3a02dd408b01e3cb883cbbc1f9fe62a5b324275fde6473b3",
+    "compiler_source_sha256": "1000229ea35236c36c8a2ca55e3559b831871d22c2533c0726fd79d7456bda4f"
+  },
+  "library_counts": {
+    "standar": 226,
+    "linux": 132,
+    "platform": 83
+  },
+  "library_total": 441,
+  "files": [
+    {
+      "path": "arm64/bibit/sumber.un",
+      "size": 242891,
+      "sha256": "1000229ea35236c36c8a2ca55e3559b831871d22c2533c0726fd79d7456bda4f"
+    },
+    {
+      "path": "arm64/bibit/viesya-mini.elf",
+      "size": 397788,
+      "sha256": "de2e522ae8ca204d3a02dd408b01e3cb883cbbc1f9fe62a5b324275fde6473b3"
+    },
+    {
+      "path": "arm64/bibit/viesya-mini.sha256",
+      "size": 65,
+      "sha256": "db3fdf8b563c7ce4237d31ee25758884049c236649028b305957f632c7592b49"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/acak.un",
+      "size": 91,
+      "sha256": "cd130da10a264c0c2d1ccd4648f13c9e3ff4cde709835f5df31fa69c27553d04"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/afinitasprosesor.un",
+      "size": 286,
+      "sha256": "9cc6ed407b4ac26283bd2f0affcbe77e1d5d7cf1376833cacdd319670ed9d42a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/alamat.un",
+      "size": 244,
+      "sha256": "a2b9c95dbaa6e7aa00375d420ce6dab465e2a981084eb624e2d578eba27c4e9f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/alokasimemori.un",
+      "size": 344,
+      "sha256": "8001beceeaadd012e95b1224db65118be760522f13e8e24256b00dc352d53ae4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/antarmukajaringan.un",
+      "size": 1768,
+      "sha256": "295a768db21ee5898ff66b7fffeb3be070ce84082990a4ea40001e0fcc541902"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/antreanmasukankeluaran.un",
+      "size": 347,
+      "sha256": "0699eff9f74c23e2068233023da549fd513a3a34086db9d1736562245b39d260"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/arsitektur.un",
+      "size": 429,
+      "sha256": "cb2ee13caa86589895c83ac7fa4031a371f4835a3fec4afbb7102f7cbc0b8fcf"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/atributluas.un",
+      "size": 477,
+      "sha256": "0aa60dde08837f981f5b133a8ec0b15c4c3b76f12a8f365aa72fbf8eac24df0d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/awalnyala.un",
+      "size": 230,
+      "sha256": "c34bdbfc8221cc2f09e8a11b9f8756d09fef79d1d610e83a400d48024fa82e7f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/awalram.un",
+      "size": 312,
+      "sha256": "85a1cbbc553c88bc003928cba4352be9a191eb88b6ca0bfa4bf99ca0d5b09b23"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/batasmemori.un",
+      "size": 476,
+      "sha256": "ee083d629b125eb6d36ad4a893b515c199b465a2574ce473aef2b9c4c9ac9e11"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/baterai.un",
+      "size": 1775,
+      "sha256": "730c5b7d29428bb084fd2cd15b5d706d7bcc53ff52e60b6bbef4a39b76db47f7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/berkas.un",
+      "size": 518,
+      "sha256": "09b4b837c9bf00b6ffa95c3a7caf2ef40b834d7f0a079b0bed757c76f88a4961"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/berkasinti.un",
+      "size": 192,
+      "sha256": "16ffaa11616fef7405b3ced2f2d3ee972e833b900eec4b147389a41873e278d6"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/berkasmaya.un",
+      "size": 336,
+      "sha256": "f44d6c4332d51826f5fc374489ef41cf5a849812baed3b66fb1a6e3910fe45df"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/bus.un",
+      "size": 904,
+      "sha256": "cee611a95d24f69dfdfac9c87da453156f03faa0cb72e29bfb8433a8f2e8334a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/daya.un",
+      "size": 748,
+      "sha256": "9adf14127f811887696d087de3fa47f1cefd967a925589a49edea562372a4333"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/direktori.un",
+      "size": 257,
+      "sha256": "c1f8e6553ceed5ed925eb3161a58e28b3c9e96980469c1a63db6f1400bd436e1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/elf.un",
+      "size": 665,
+      "sha256": "af7aed3d51f70f0e1a89673087ad68f2e188eae7992f1ac8f09fe27df31b179c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ethernet.un",
+      "size": 1102,
+      "sha256": "5989f8dd29aed916581c0f26f69129fe844f134a90a78e624203aa83f69f7ac6"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/gpio.un",
+      "size": 1129,
+      "sha256": "ca619bb706e9ca306592a78b0962ff038e1e68f8643be874c8a3e1d4a3a6f02f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/grupproses.un",
+      "size": 128,
+      "sha256": "6b2106493acb6691f055ee278331d1668b5b8d7fde8ef1bee63074d46fd30163"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/halaman.un",
+      "size": 597,
+      "sha256": "2d8226ef06a8ed26ac6ed21941bc0538002fa157f712d2b29384e8d523af671c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/halamanbesar.un",
+      "size": 1060,
+      "sha256": "16cab98d1512b1818017a8d3e0a66ea8f003608eb3a596e4104b0e5351264aad"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/interupsi.un",
+      "size": 888,
+      "sha256": "f14432a8f4b80923df9ce0633b62badc584e7766aed3e7d11c0a7bb5ac2c1d01"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/inti.un",
+      "size": 426,
+      "sha256": "ebfdd46101b0841694948b15d701e90d20c43bc4c8c395d9c4656425bf682583"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ipc.un",
+      "size": 334,
+      "sha256": "ae827aaa138feee1a6631e7a19fb5e1e6ac5cb91da3868ea97b91ab22543b5b4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ipv4.un",
+      "size": 621,
+      "sha256": "04c8d1b848700726db6ac4d2dca18282db5c1b9f065a724b0ac699c3e13f8c1d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ipv6.un",
+      "size": 122,
+      "sha256": "1796b2603267d37f7213d16d7f562da40bb0606e54f9e695ed0e1256e1f9a602"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/isolasi.un",
+      "size": 1588,
+      "sha256": "adbfcb2ec09e08dc9eaea7e316219ed85fbba7a79b2087324d24b1ba2d9204e0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/izinakses.un",
+      "size": 614,
+      "sha256": "7f1f1b661d47340da3255a59abf96fdce9c4943764aa168dd9f7416aaab80ebf"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/jaringan.un",
+      "size": 139,
+      "sha256": "aa6b835f784685f0518690e49b80a316365756b2b0067641042987a45e31b71c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kapabilitasproses.un",
+      "size": 1103,
+      "sha256": "72d407371aa2e26b25ee2752b3f3ce433abbea8b8da3574684078b6e3a34be6d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/keamanan.un",
+      "size": 220,
+      "sha256": "28d5ed5301f18debf1abf0a05c5755dd8938504a7ece548ae18e8a5b1a3a345d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kebocoranmemori.un",
+      "size": 642,
+      "sha256": "d6127aa1380d113a7ddfe362e7d72f55a17fcaeb9ad2c43f1e2f457da4a56d54"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kelaspelaksanaan.un",
+      "size": 249,
+      "sha256": "1d1424d807b4077428865b9abf9ef510a93a2f6681a3046a9c5f3376ed540d65"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/keluaran.un",
+      "size": 185,
+      "sha256": "a37f1077a348e533839070f73b1ef3595b8f891ab9d2f20d36bd46ec841be36f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kemampuan.un",
+      "size": 1973,
+      "sha256": "adf4b6b7b6dce05565431e8824e197093e0c83bec09e03e33e6a825d3cfcab23"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kendalagrup.un",
+      "size": 340,
+      "sha256": "0a01dc419ea8c73b5344426a7ecba2fb2a9356ceeb58a15e514ebabe0c965d30"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kendalapekerjaan.un",
+      "size": 201,
+      "sha256": "a08abe3f68c4cbdacb0074f721680007aad4121234c06a0b6f26ae0cb023c8ab"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kerangkakeamanan.un",
+      "size": 910,
+      "sha256": "aaf183b8753687d1247926394cce0600228ec533a603de9f1416ffa46a537d72"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kerusakan.un",
+      "size": 758,
+      "sha256": "114ac6a23c5e8c5e119abcd70804d6998d9ae0ec74c9e9f30ff4bfb1b3cf3c82"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/keterhubungan.un",
+      "size": 893,
+      "sha256": "9de3315110b4a64c4c2606a95fff601aa4a9a5ee225b7b39970a06e3174af1b2"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/konsol.un",
+      "size": 277,
+      "sha256": "418474740502539121aee4055ece0d6142a70cdbc6fea1d363df2646c5896136"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/konteks.un",
+      "size": 441,
+      "sha256": "ee4bcd69261e559af2a443c5daec63a306fc5d7e264bdbd403c7d6e911bee644"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/kuota.un",
+      "size": 301,
+      "sha256": "f46ba9a0e03daa89ecbd444b2c2a2edb48d3bc0af46434544aeeb990c5495250"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/layananawal.un",
+      "size": 742,
+      "sha256": "f8e9bf1f374322ceab1e66ddb97420e5abfe9d449eebb0027ef06b0a0f1a2f9b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/layarbingkai.un",
+      "size": 292,
+      "sha256": "5d959fd5e096855ac5fde33135bcd349c33fc1dd6ed7dbbc6bd20d513944d44f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/layartampilan.un",
+      "size": 915,
+      "sha256": "5d3eb7637e5b4ba408f0109ed29fc40580bc73d76dfb63037143da1789dc1c7d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/masukan.un",
+      "size": 148,
+      "sha256": "9be565e40f042d02bd97f9e209d78252d17a9014527bc17ca83d7e72f5e45eb3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/masukankeluaran.un",
+      "size": 279,
+      "sha256": "f8fae6d847d4636b46c8f48290635f3b10170292170ed12bd498a1ab3ffa72aa"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/memori.un",
+      "size": 951,
+      "sha256": "0399e517eee4e2abf8e95d991ee4aa484ab817be3d9d4d4b48aefb780b308a04"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/memoribersama.un",
+      "size": 192,
+      "sha256": "01a34d2778c32e7972943396adf4ca06ad21c3c22fd1e520ef307b9a91b9d3de"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/memoribersamaantarproses.un",
+      "size": 563,
+      "sha256": "276a31c53bc499f2a510952aad12fe9103ed2b998fbd14887985e92faae380e8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/memorifisik.un",
+      "size": 513,
+      "sha256": "8467626a0d05b270c20cdb15f6421626c7632cf9a07f918e477e55d24f03be61"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/memoriterpetakan.un",
+      "size": 155,
+      "sha256": "932627e6a951f484918cc57258df30a14bb77a3be22390cbf5f38454adb0f5d3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/memorivirtual.un",
+      "size": 835,
+      "sha256": "d51d1c6c801622f37c5911828f4ea2ccd4552b79bcca19a1f2ab1b0577b3e12b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/modulinti.un",
+      "size": 887,
+      "sha256": "636bba81e0dfe746d7ce09f7d40218bb0772b2b654dc4a9e397404da6f9919ca"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/namajaringan.un",
+      "size": 422,
+      "sha256": "b6f1f63deade13792e7e03598dc2833286b58714dd96b027b5bc0d9868baea7a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/nirkabel.un",
+      "size": 923,
+      "sha256": "69dc790951d682618c2af855abd78e6320f090f8aca437e24166b9e1b42c9f08"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/numa.un",
+      "size": 974,
+      "sha256": "3a39fd5dccb14665cedd35b5d8d28ce74ab5d9a27a2836ff917ab937c217a33e"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/paket.un",
+      "size": 477,
+      "sha256": "4452abb83ce224553e10d199bc6ac3223d146bc094557157aabf3a1365624375"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/panggilanlangsung.un",
+      "size": 138,
+      "sha256": "d493567ba2438db2b3c2f111912017adee7ec0915463083ebabbc65ede337917"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/panggilansistem.un",
+      "size": 372,
+      "sha256": "f347192135decdf3fd04b03c6c487b86eaac1df6cb315341f43318e83d7bd377"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pci.un",
+      "size": 920,
+      "sha256": "a4d60681c76b112cfdf1d1aa9c9393ce6afdbcac190389e8ff5b90a815a12869"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pemantauanproses.un",
+      "size": 182,
+      "sha256": "7c6cf514ca72e5f716d6844f9e7ad2c70b28c1c7eccaaebfb44194a5add1396b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pemantauperistiwa.un",
+      "size": 481,
+      "sha256": "305dbdc9247d26251d2add3b41a2a41219207e5fea5fbfb24c42700370ac84d1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pemasangan.un",
+      "size": 644,
+      "sha256": "89bdc09a72222962f330de088b0258c52c44b8e845c2aa210ce12212007860ac"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pembagianmemori.un",
+      "size": 151,
+      "sha256": "2d6517cc9eddd4ebe608eb15419706f9643b262dfd1931a2148a59c9e4f842e9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pembatasan.un",
+      "size": 216,
+      "sha256": "2adca5ea9719c91689d327540d98acf1261ebcd99ae7e77c1daf724fb1adee3f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pembebasanmemori.un",
+      "size": 161,
+      "sha256": "f5378d04829947b77632b28aa3233720be9183d5d31b8a30e60b95604f037fbc"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pemeriksaan.un",
+      "size": 1235,
+      "sha256": "c7e25aed6cc3d148b76ff455ee52b4248948f683a9847cd938320f4f54cb1274"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pemeriksaanhak.un",
+      "size": 1973,
+      "sha256": "ffc190980354f7bafcda5e055eedb0bd3d977846095f46a4a9ffa285b4bb121c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pemetaanberkas.un",
+      "size": 271,
+      "sha256": "8d63bcf12b96919ae9de23f9320d4ba6069de0d6d1e14290d9ff466a5634e4f0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pemetaanmemori.un",
+      "size": 153,
+      "sha256": "60e1650c0cb2b2d6c9f1fd3b29fce993fa5950298fbb8dac5bd6b91ea4f8e447"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pemuatanbiner.un",
+      "size": 1196,
+      "sha256": "550e6e03dd1c2d7e0c36120ea94a0522d2251d344865749755f658f6e868f6e6"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/penelusur.un",
+      "size": 981,
+      "sha256": "22dbbbd120543c0de13350538d32b2f57ec7f0c9002eb28e7d6ae12fba3b18f3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pengaitbiner.un",
+      "size": 1580,
+      "sha256": "f7ceb59cab13a322c4641740d568f1f3f7ee5f8aa3fcb686355786f547df8516"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pengalokasihalaman.un",
+      "size": 322,
+      "sha256": "0a17b3b35efec18e2c7d9422edaa519ba202e440484745b1eea1f3f3e08fb080"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pengamataninti.un",
+      "size": 736,
+      "sha256": "7eeadf4550aed287d6ab56b58419d19cbe5777eee4881c25646a3baf3ca70214"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pengamatjaringan.un",
+      "size": 1805,
+      "sha256": "2cad537e32b03f42259fdd7de505879d3d9c6c7833a89cdf9781dcd9546eb032"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pengaturwaktu.un",
+      "size": 693,
+      "sha256": "91eb584e7c5cd8f0b2e531c4228197227d17c7a814fb58dac9bd927205ec48b8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/penggerak.un",
+      "size": 885,
+      "sha256": "8e699166718bd556624de5037d14cbee08a22a6db3333f95301aec2984d03a29"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/penghentianproses.un",
+      "size": 113,
+      "sha256": "b31d758d3728825046cce087167df824b2f956c63b1e622fe396a2265b273559"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pengirimperistiwa.un",
+      "size": 582,
+      "sha256": "880830bf6ace0a1e8f38eeefd465a5320dd7655a17f52accdb710d28cab71980"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pengolahgrafis.un",
+      "size": 362,
+      "sha256": "6306e24c80e1fca2441b8cbdb5d6f159a3444ee002542eee59aca1b7c4857bb0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pengunci.un",
+      "size": 300,
+      "sha256": "c8b33f518cf3df350dc661af077de929020a754c9acbff7d5018e6d5e5b3ba78"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/penguncian.un",
+      "size": 185,
+      "sha256": "c8673be66b327ebbed33d325fd400e4d734a6bd62675dc25d69b9204b14d9150"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/penguncianmemori.un",
+      "size": 268,
+      "sha256": "cbb02c58ac241902a49dc2686d43993057b2ea0d88bd3045d219d04fa702c460"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/penjadwal.un",
+      "size": 161,
+      "sha256": "8be9a1ad92aa434ff5131656800347d9a924682d4c52a26699b2d59cc89efb3a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/penyaringpanggilan.un",
+      "size": 1893,
+      "sha256": "2dd6a2589a1434af50e70659d122829051ed559b168caa3515d13681a715b28a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perangkat.un",
+      "size": 912,
+      "sha256": "d6c3c4a4a3c8a0705673f26a326d2462f3cda8de5cd2b349da81013da5a8fb54"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perangkatacak.un",
+      "size": 448,
+      "sha256": "182fea1721bb123baaedfee9178fa963cd63ebcdaaa37c0462ca5f51fe764021"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perangkatblok.un",
+      "size": 356,
+      "sha256": "fef1de7cb065bd229a9f7e41864c57e2bb0ffbea44d217b0b3302e2ab03a68dc"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perangkatkarakter.un",
+      "size": 417,
+      "sha256": "c94afe40942b3ed188df0c77b5399708ed76a35e93bf06cf065afae2de6bd579"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perangkatmanusia.un",
+      "size": 910,
+      "sha256": "8356a9efe0beb90067704c1d5d0c5fae05e47d73258d0e3801ed8fdbfb685a9b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perangkatmaya.un",
+      "size": 258,
+      "sha256": "acab7b996ea7469931c8c705364c52169c785d2e3b7ecf99d7f31a98eea9fd45"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/peristiwamasukan.un",
+      "size": 914,
+      "sha256": "6802f77b8febf900ecf58c6fcead4c8bd5206723b652c74c628b4878619d1286"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perlindunganhalaman.un",
+      "size": 242,
+      "sha256": "16293633837c218d23c71fa1ce468883a9104ef48a868bf510c00a6d36083d1b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perpindahankonteks.un",
+      "size": 2017,
+      "sha256": "18a86f4ffc67ef62abdaf4d4c34294803d2e54f1252fdc7a2e1dcb31fc7ef1a1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pertukaranmemori.un",
+      "size": 523,
+      "sha256": "e5cf9f11b6efd2f6042c9629701021dfde97d5d888692320b5737dfdea6352b1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/perutean.un",
+      "size": 882,
+      "sha256": "ba3203e46650b26003be0394454709fc4232615b756e6e29d597e9924c5a4daa"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pipa.un",
+      "size": 325,
+      "sha256": "421ed13cd5d0483df5c724ee908c6267ac997e288acb906c061cc7f962a95233"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pipabernama.un",
+      "size": 154,
+      "sha256": "fcf7ba51f5080d48a13c618a70d9aeeb0c375046423a163d77c5308a294a3de1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/pohonperangkat.un",
+      "size": 751,
+      "sha256": "0655a58b4ad3d8af721342e7ded219bb2773b33a3811639c9d43533140ec792f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/prioritas.un",
+      "size": 207,
+      "sha256": "8a4a35903cb4743c77dd055b3bfd01ecc5a8e20e332573e4592ddccc1dd55b15"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/proses.un",
+      "size": 371,
+      "sha256": "7168548445201f6bc31cce27a0051fc55e4068cbcb1aa41c7f8139abda5eaf72"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/prosesor.un",
+      "size": 467,
+      "sha256": "6235dbbb5e90adc8a6ff04701fabe563949cf6eaed7611eabdfc1e4e62bfe635"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/relokasibiner.un",
+      "size": 1119,
+      "sha256": "f72bb99df5f0125e45982f7adc825a5945ff8a473376c5ad2dec98712eeabd0c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ruangalamat.un",
+      "size": 596,
+      "sha256": "bbf5cf37bb0a0ff9ad37e253c9e6f0649fbbde4a8509a413a103bd3d0c1791d8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ruanginti.un",
+      "size": 864,
+      "sha256": "6d32b131932e2ec92d54a3531e88044f95e5957c7012ca7d627f6785cc003d64"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ruangnama.un",
+      "size": 647,
+      "sha256": "a4a61e94f88ffb548b31475716e028985edfc41f092d47f94470694c96885410"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ruangpengguna.un",
+      "size": 191,
+      "sha256": "b66ef08b56aa4d0e4313692ce7789519261fda17c108f589bd86395e2185d4ec"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/ruangpenyimpanan.un",
+      "size": 453,
+      "sha256": "fd42bb18fa74a6260690386f34acff752fd1d84290e636e01a48e68158f990a9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/semafor.un",
+      "size": 540,
+      "sha256": "3b7773bf84f0f1391000741509ab66a085b7d48e57a3b45cb545bf542b01ca21"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/simpulberkas.un",
+      "size": 586,
+      "sha256": "1229ee01e69241b16f4eed25f90a9685852dcfdfd73faa66486fe7f337c374ce"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/singgahanprosesor.un",
+      "size": 1675,
+      "sha256": "7ddec4a16de1905308d52c06ad3df303036d2e6898dad73d04a17e3e063d94cf"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/sinyal.un",
+      "size": 854,
+      "sha256": "07ac23e52117cbe07f84369ae4f1a02df358518b187903c0487b2693106f2107"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/sinyalwaktu.un",
+      "size": 562,
+      "sha256": "e9dce9984b6eb5426f89bff7b1c8d1444bde000cf144bc48f575584ed3e0f46a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/sistemberkas.un",
+      "size": 276,
+      "sha256": "cdc05305a5dedffb063b984bf4b300ff339d9fae31eea2619fd0079d9668e8ba"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/soket.un",
+      "size": 608,
+      "sha256": "fbb20012cd083128a450ab2460afea6205a2bc925fd12d0229714aaa5cb71cad"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/suara.un",
+      "size": 1109,
+      "sha256": "7222775bae3a7351f77b4015fda5c862d4ce362cfb6ca945d19e98b01f69ca8f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/tabelhalaman.un",
+      "size": 423,
+      "sha256": "7039adf3746df652ad4503d64a1f2c0391adb939f250acf6e4a176a5bb64f340"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/tcp.un",
+      "size": 1426,
+      "sha256": "2c7240113b3256d41922e6274b5f19b7001959c2b821bc38fd3435c7efc059f3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/termal.un",
+      "size": 1671,
+      "sha256": "6b4397caab35337ae6e91221cd12c8766d3e77f28ec17899c255c372e272a2c6"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/terminal.un",
+      "size": 861,
+      "sha256": "fdedf17635377885d5f3f2a88fe719d875fbde0189def0857ffdbdfdfa513907"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/terminalsemu.un",
+      "size": 179,
+      "sha256": "6ad308508fe0481ee3a8cc5094fb24d87caaf7f69777e14b456daa84676d6598"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/titikmasuk.un",
+      "size": 592,
+      "sha256": "66658c750941eb02b0d77ffa56126f6381a0e514828f3f5869de101f5b3202ad"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/udp.un",
+      "size": 1325,
+      "sha256": "1c53f24863d4745a1991927255bef4ba30c39519120e3d357c6ce29cb15a4172"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/usb.un",
+      "size": 920,
+      "sha256": "7427e20c52aaf1def9b2a3b0bba28f56c57923ff1c19b3f05ee0e74f16e5069b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/versi.un",
+      "size": 790,
+      "sha256": "67db9bc142d69fed27d56a59556148915f7c446138437bb88577aaa9bf3e0fac"
+    },
+    {
+      "path": "arm64/bibit/pustaka/linux/waktu.un",
+      "size": 484,
+      "sha256": "e3e85fabf148364a9ee4f73d184faeba3ebec0b82e4cce4c1c88306f5fcb5360"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/aarch64.un",
+      "size": 469,
+      "sha256": "f20d8f1ebf63311dfb7e75e06ae6241123bb95738980f3eac86ad0cce4e1d828"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/abi.un",
+      "size": 201,
+      "sha256": "cab987899819c8eb0460c196f4f1e5485aa6dd9db19aa94a4e3c1e031e226734"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/android.un",
+      "size": 535,
+      "sha256": "112615912bc7d06756f19b4f7ef8275462655201797170de91c9a84c38583b24"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/androidarm64.un",
+      "size": 440,
+      "sha256": "d436d991f638a31b1f2d3dca85d6626598893de84e261c23ef8569f928e0adce"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/antarmukabiner.un",
+      "size": 701,
+      "sha256": "e1f7ef2fda9d74d5c6477b0cf10c928b6a059c054e26b3f57c36e1dc3a4ac740"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/arm32.un",
+      "size": 333,
+      "sha256": "61c91c3e3272cc5086680abe1c68c389dfdaf249236bba0fd799d598849c3f9b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/arm64.un",
+      "size": 407,
+      "sha256": "7fbd76a702b6aadcc7287a880d346cb5b1808be63f154a1172aeafe5de5e3124"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/atomik.un",
+      "size": 667,
+      "sha256": "0636b0c375f5cc691d4dbdf6015e4b847184adfd7d4602ac024365c63f4cedce"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/berkas.un",
+      "size": 293,
+      "sha256": "38276aac7fbfa2cbbca341adfd9adf97ba5105a77fc535fe109b7aca7e32b809"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/bluetooth.un",
+      "size": 243,
+      "sha256": "5fe01a7b4d38346a5837db4e3efa2bcdb24a3cf1e5a0d66fcfe8f458968fa6db"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/elf.un",
+      "size": 690,
+      "sha256": "1ee1999d5496540bd23195868171eea92b2a01c443996839f94797f7f716a253"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/fituratomik.un",
+      "size": 788,
+      "sha256": "cba1a40c320928078e94b56db670106794973b743ca480d604bc6808746fbedf"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/fiturcpu.un",
+      "size": 1232,
+      "sha256": "62083189fd2d53610b1be46035e5b6cec19b943bc0f7bc093d621af6b97063fb"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/fiturkriptografi.un",
+      "size": 956,
+      "sha256": "8c583019e1800d16aa1035122292e052ebe217c1495b5df92324492bd8777d9c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/formatbiner.un",
+      "size": 885,
+      "sha256": "c9089649eb70454cbc9325075bed16f674ec32f9944db4ca2f99a823bf24b236"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/freebsd.un",
+      "size": 460,
+      "sha256": "ac855a9b72204a99dfe22f9def6f676f0f12dee342cc4bbf74448d81663bf1d7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/instruksi.un",
+      "size": 539,
+      "sha256": "7343e3db16dca58b46a37d7ef2bbac428ed0a5609e72c632bbaffbd7aa7f66a4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/izin.un",
+      "size": 232,
+      "sha256": "a3401526028bc1ceb6599ef380e9a6f5de2a2b60cab9c4e3f4b89e6760321590"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/jaringan.un",
+      "size": 488,
+      "sha256": "e05d4c11a9b4bdfeebdde5e918f553956ae85d7318c744526c667edac3a6d738"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/kamera.un",
+      "size": 247,
+      "sha256": "c5f0a400fb1a0d85912917eb585aa32e209c83db63a211e1fd5beabe20dfdb46"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/keamanan.un",
+      "size": 419,
+      "sha256": "ded8d64796645657ddab04b475ee4090d31080365eef394b543d8fa2b5a27f64"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/keamananperangkat.un",
+      "size": 686,
+      "sha256": "96b8e342d989764d4a5ede4c2f958aaab99aa1104069ec686cc2a1c582fa9c58"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/kesesuaian.un",
+      "size": 728,
+      "sha256": "ba10fae0e8a008f557e8b224448d01960e5bd93a01e5b87bc7c809160d5f18f5"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/layartampilan.un",
+      "size": 769,
+      "sha256": "fc99c1a003f0770bb8425916eea9e9a87dcc06ea31c38f3f998fdf200d1e87c1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/linux.un",
+      "size": 279,
+      "sha256": "75e0b1f94c287f493ff61918a2aac2d2d17f1acc4943d9564e195e433847aaa2"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/linuxarm64.un",
+      "size": 430,
+      "sha256": "9251a9cf01072a65cfbbfc8b1af2cee89e9d39c11437043660e59906f51aa74f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/loongarch64.un",
+      "size": 614,
+      "sha256": "5b35f23e5298a97ce836bbe50a1bc22a8cd4a8f5cb4a27fa71ce24000b63e138"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/macho.un",
+      "size": 619,
+      "sha256": "a90a8b5e09b0e9cff4e1d561cb355cdb054e3e14541dcfe8ed586afc62531379"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/macos.un",
+      "size": 426,
+      "sha256": "5e944c2dfc6fcd69d6d37ceb50f48ff178413e2b3ace29a7be1eeaa20381ee2d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/memori.un",
+      "size": 462,
+      "sha256": "869d51e24b6dee218658a3a211e8c690ae0f69468e2e90aa571059a6a5fd0a49"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/mips64.un",
+      "size": 436,
+      "sha256": "06bc6a906edf8b48d14549d8d5f2ceab260b20a80cf25cec30c97ef1a6e19837"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/neon.un",
+      "size": 661,
+      "sha256": "4cc4cb79ec7a7743ae08bca37be7e840b6ecec293cfdde5f748239fe21dfc354"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/netbsd.un",
+      "size": 425,
+      "sha256": "a33d8e99bc567e74f2d0c2fa5dcb51808ed204d21578c8a4c324064f06e5af8a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/nfc.un",
+      "size": 239,
+      "sha256": "aee7f86b2a5872b4c0e4508244c1b86504b3e123b9fceef61237446625aa9529"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/objek.un",
+      "size": 532,
+      "sha256": "de565721dc91794bef1cac1536666e8d734420179aa3cc4c03bb4ffd0490ec43"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/openbsd.un",
+      "size": 460,
+      "sha256": "28f7711e48e57fe5adb1f123eec1d99e17bc75d58dc97e0b756244df2099ced3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/opengl.un",
+      "size": 330,
+      "sha256": "991cb9a921180e037df8c5dc42274df9111c095ca39bbc1c888cde2af530d340"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/opengles.un",
+      "size": 301,
+      "sha256": "ff85013a8840efc7bef4f4b743c8b752da537d8a2517b3c02749d86441e45a58"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/panggilan.un",
+      "size": 492,
+      "sha256": "ccd67849dbcd93fd33984c8ffb4691518032a7af22df4f90419c1d75cc1178f2"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/panggilansistem.un",
+      "size": 296,
+      "sha256": "8cabd0157462c59a71890bfdccdcfaa2824425f4aafe41a929aa57454422cb33"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pe.un",
+      "size": 501,
+      "sha256": "5db9d8f7f05135fa25142d586496fb0b06afe0043768e46f810723b55e015dca"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pemasangan.un",
+      "size": 252,
+      "sha256": "233a06059f20233f1487729993cd595b93eb5b828d75c9f38e39ca850ee0c2e9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pembongkar.un",
+      "size": 832,
+      "sha256": "ba22c888b20d57f35a8666321dfb48acb6e226a94d104cbb5f10742d35fa1dca"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pembongkaran.un",
+      "size": 1103,
+      "sha256": "3348aadec5c4d9f8204d8a638a45bbad75e94139ff997c2630880a5aa0ad10cc"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pemuat.un",
+      "size": 529,
+      "sha256": "b946e09b5387257c911ae1ae70a02b5287194122b64f54a49fed02ef1ef07377"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pengaturdaya.un",
+      "size": 1809,
+      "sha256": "3644ead061578dd3df7b93b130379488a2531b47a242d7cd96019f18aad86fb1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pengaturwaktu.un",
+      "size": 252,
+      "sha256": "18819ce5821a0ef742917dc839e2df21fdfe6a091bc4949b77294ed4767c5a2f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pengecualian.un",
+      "size": 412,
+      "sha256": "8b1e788128c677855d3aa454b906734d5972d64ee6eec9bbe0fab3a85e1b2f4d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pengelolasumberdaya.un",
+      "size": 1123,
+      "sha256": "9cc362a7e1af109665486e46801bc81c9727d60b7ea773a3e7328bce0c7dd1b0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pengolahgrafis.un",
+      "size": 345,
+      "sha256": "672ce1294bb4f0e6e68f70c11fbba83f9221a46233a1a33c9f69e5432f0cebf7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/penjajaran.un",
+      "size": 398,
+      "sha256": "3662b56a3da297495c7be8028a69c5929bd24fec5b7530644f26b234dcab77c4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/penyimpanan.un",
+      "size": 241,
+      "sha256": "0365e2ebf35c5342eb594171c6442475879a2c9b83d9c3d91d92fd0927d7a2de"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/perakit.un",
+      "size": 511,
+      "sha256": "c80125d4a525df9d6d68f9adf51d3fd762b2aebf28211f44e98d954bb2bba488"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/perangkatbergerak.un",
+      "size": 205,
+      "sha256": "ec98a4974d61d46f6ac173c2b563384648540a32a2a15fbdf0ec2576e715ba83"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/powerpc64.un",
+      "size": 473,
+      "sha256": "e891bfb26068f14528dece3ced1ebececce007baf0b4402b04c7f6f012e923b1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/proses.un",
+      "size": 944,
+      "sha256": "76077cc12f51eca028726699296fa948f1d0effda0389554deab7414fb8de79e"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/pustakaasli.un",
+      "size": 639,
+      "sha256": "79a0c347182754acaec0c233aa44807a0265efc29e80885eab6e3e3f11084335"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/register.un",
+      "size": 359,
+      "sha256": "08576cf346c26485c522fb73efbbbba8d96822dff40ffbd4d0b589bdd226e60b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/relokasi.un",
+      "size": 549,
+      "sha256": "02fec2d5dcacadfae4d23dd4ce48ed7b105bb6af0d877a6f7e1ce86293c7791c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/riscv32.un",
+      "size": 471,
+      "sha256": "06118c62df79f431ac5f352b4e52e83365597dbd36fc98ff9e0088ef8fb04b8f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/riscv64.un",
+      "size": 471,
+      "sha256": "6d020cc6df587b7629afc99b6e43ab1f8275b76e633fb09fe8b4682247d9cdd0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/s390x.un",
+      "size": 399,
+      "sha256": "b768a146dab1a1964d960b2eba2a6e493f7eaa941842a93b2a5fbd74cae360ed"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/sensor.un",
+      "size": 238,
+      "sha256": "5502bba834976e0fd7c7e07182ae53bcceab5b16828ce27d759256d914190e63"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/sentuhan.un",
+      "size": 972,
+      "sha256": "8f2db3ab838bbc7446355f94d42c5b54328a92df3a41226c18c560e2edc8bf6f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/simbol.un",
+      "size": 531,
+      "sha256": "451f4ef9d8c17e01e75fe8d451fb05552b8e65f350acb1a8cb86f92d7aadede6"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/simd.un",
+      "size": 661,
+      "sha256": "5c33fed3721c1f55f113eee576f2e8f5819050c78ec1516399f5223ead05b94e"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/singgahan.un",
+      "size": 978,
+      "sha256": "353dd415d710b15a0522acbea7af4abc8703050cf3e70180d054f3a5ae72a1fc"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/suara.un",
+      "size": 233,
+      "sha256": "a5f38607e099a0d1cff311b10795d7f266d3da10faf5e47d5a6ffc68c69de191"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/susunanmemori.un",
+      "size": 718,
+      "sha256": "733c6de67fc5ac0948c0ee1652840c10b65a19ec88ce513706fbe31177d619f3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/sve.un",
+      "size": 648,
+      "sha256": "9113e3636d07933742635bdadb5ac7a551ed3800bb321897381b95ea3297b8cd"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/tataregister.un",
+      "size": 663,
+      "sha256": "a985e416f224f7452da6a2fd694a7586ddc0705a25815aea63ece33fa2f72157"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/tautan.un",
+      "size": 1029,
+      "sha256": "35ffb98a24d5945cea2ca17b5381eb8e653d7ab12c40416074e85f5587d805f8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/thumb.un",
+      "size": 219,
+      "sha256": "7e924cd89d7478be58c8d222a26811121f3c7ea988c9c8f2c65fb03bddb6002b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/urutanbytebesar.un",
+      "size": 462,
+      "sha256": "5f395f305d33241729955603bb4e9197e71215499af3ffb754a83442fd28353c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/urutanbytekecil.un",
+      "size": 462,
+      "sha256": "21a717bb93140d75453f59d7cdff6f7819fb047531d12ff25bca14af0e29597c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/usb.un",
+      "size": 291,
+      "sha256": "8966bff9cb25cb01f60247bcaada840715288b60248c491e1fc1e509edd3eadb"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/virtualisasi.un",
+      "size": 224,
+      "sha256": "1fcfd244833de40d2d5c05feb2c404a70c2030459a1d66000bcb4da52ce94db3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/vulkan.un",
+      "size": 299,
+      "sha256": "59ba060a244ba0f3523ac19ff956afcf51fd9219261a986e7e94d9e751ab460d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/wasm32.un",
+      "size": 527,
+      "sha256": "ca793bb02272a14b1b447748e48b7862305bb5aa0612d08f4a8efc7a613e9040"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/wasm64.un",
+      "size": 435,
+      "sha256": "5c4f0f77e964e5e63d5801f5d5383e6641afbd073f2d5af5c1d8680bfbd14dbe"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/windows.un",
+      "size": 562,
+      "sha256": "88dd3fc7753e66193b2c6bfec2f54a5b958eaceda981fdedc329b2f410d8ea58"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/x86.un",
+      "size": 329,
+      "sha256": "5db44b6aaa8d1621b5848ce551423006fef76f688f7ca6a53da31d6fa521f242"
+    },
+    {
+      "path": "arm64/bibit/pustaka/platform/x8664.un",
+      "size": 432,
+      "sha256": "656245ae0070722d292e368961a9726277629872860bc0aa7854ad0efe05cad1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/acak.un",
+      "size": 462,
+      "sha256": "e879556cfff449d57ebdc65d29770d7ac9d058f64223808ea222477a242c5da1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/acakaman.un",
+      "size": 1182,
+      "sha256": "5f64119ff878da1c4141aa4e912de62372caf7edc5616354d8c627b688586441"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/acakumum.un",
+      "size": 420,
+      "sha256": "43cdc7e3ce9e17fcc36aa346d590a7e07540f1e651dc92e8e689f8e7b6d03bfc"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/alamat.un",
+      "size": 1168,
+      "sha256": "bb6b5b4a468c24dad15380dcd31aa9053a4d5c8c635ed19a5571e2f8a658a7a1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/alamatlayanan.un",
+      "size": 1778,
+      "sha256": "c3b3b6c6887f93254157fde64c2c41e2d9e56e19cd80f251d77819b0dc8ac7b8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/algoritma.un",
+      "size": 1567,
+      "sha256": "96f982c4c28931dbbcaf915019b4922bc529745b68ae334e3072e6e3899b07b9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/aliran.un",
+      "size": 533,
+      "sha256": "0238192a31bcab29f3969284aec41ba80b4a69e029bdd9f3c9def8bcbd991d14"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/aljabar.un",
+      "size": 517,
+      "sha256": "85132204975f6ef286d6e0f2ee18ec185998815934bab84337c0efcd476a56da"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/animasi.un",
+      "size": 816,
+      "sha256": "c2f748ccba1e0c1f59b1dd7ae56db3f1643b4efa4f8508ba9bcbb5aa3a07f585"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/antrean.un",
+      "size": 1039,
+      "sha256": "c6f7bf3d2d7c273d63d8a93bd6a49d48841dd60e92a65b1aa0afb6fbb421a596"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/antrianprioritas.un",
+      "size": 1283,
+      "sha256": "8f3f42c271a3d225b98f8c2e4820f9f6bfe4efb896b2ebad7d76df1c417a22f1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/arahteks.un",
+      "size": 355,
+      "sha256": "3ccf47991471b4a8573791cecd46ec8bc229694fce4acb6585bb031d1e8a1077"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/argon.un",
+      "size": 14943,
+      "sha256": "7ab90793e103127a2c46f419967df3148107663c9e3578c010d088a1ff7b152e"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/argumen.un",
+      "size": 1284,
+      "sha256": "dee1b25ff5310686dee8af855cdcf22f2e2792489b2fea71e7c906b585713fab"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/aritmetika.un",
+      "size": 991,
+      "sha256": "723a19b935e42c72afb58d6e29391cdab9b7a58613f627ed4f89ac0df92f2ac2"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/arsip.un",
+      "size": 3057,
+      "sha256": "9f16422bf4a3eef0c57b59ab8f1fc307870239ff56c0823ec31f2ebaea345726"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/asinkron.un",
+      "size": 1096,
+      "sha256": "d3fe5c5220ff503fb9a275e73404e8ace7c95d30dfaeaa724dd9f55465c7e909"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/atomik.un",
+      "size": 1072,
+      "sha256": "8464e03bf30fd3e8ea26bd6ff44ce4ac0572496e0c329f71f40dc01223b39bd8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/atribut.un",
+      "size": 1288,
+      "sha256": "47923257464cdea9702a9b8b81fb34e15f82301adf06da23fb7f108dcdfe57c6"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/autentikasi.un",
+      "size": 2137,
+      "sha256": "5d0ff88a96bed3387423ba7a30d7c62c00a1cafb7729c9eab58435f73ecf6bb9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/bagianbanyak.un",
+      "size": 2410,
+      "sha256": "8e50cf429d2254dc23787da10303f13c4d0ab90c15518967106ffb0792b8968b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/bahasa.un",
+      "size": 3388,
+      "sha256": "b770a2835819d50c1c41d6a424832909840fef91baaf622c0916a3c26718e100"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/basisdata.un",
+      "size": 1293,
+      "sha256": "e81fc38c417c450c2f3a6d9ca17b401b4f2e8cdc140bee29bc1f86359f55e577"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/berkas.un",
+      "size": 1546,
+      "sha256": "f3fc0d9155fd7a55284d484df101359950eb5df61c58599d6c3360316879a233"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/berkassementara.un",
+      "size": 1208,
+      "sha256": "f0443c3943f966fa095f84b7a91c3c7eebb6d4243e1f131ee568381ead97ad7d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/bilangan.un",
+      "size": 554,
+      "sha256": "2e55538a9124787f96d691a9cee32dcaf4d2ea0529d2301c8a4226462067f778"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/bilanganbesar.un",
+      "size": 3119,
+      "sha256": "636bc688397aed1b6faf6c7e370bd99b28de8dd29df4b037f6ff97fd56dbfc52"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/bilanganinterval.un",
+      "size": 885,
+      "sha256": "1a9c60471bd6afb4fe5bcba5f1914b35f7d35396194f9525ee76478fedc7e650"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/bit.un",
+      "size": 1485,
+      "sha256": "66091e3352780da4f727014dc73426a7a9f7859b9860b94c0e38c6602c095400"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/byte.un",
+      "size": 816,
+      "sha256": "2e7a15d885eff0736310d282f9f24ffc48e4e9f24bb493c36fa70baebeaf907e"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/csv.un",
+      "size": 936,
+      "sha256": "d44f751808d599d45f261f0d2d040207053bef07c74691dda9691247663ab966"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/daftar.un",
+      "size": 1765,
+      "sha256": "900fa7e3a55ef9f0ca9a6c90293c2ec9eb04bb8a46899b9bcd56b9742996b1b4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/dekompresi.un",
+      "size": 692,
+      "sha256": "c995a82e508e699ddd27505d6b0d9d2aa3e675348da8ee33a5d549d7017fd297"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/dekripsi.un",
+      "size": 235,
+      "sha256": "76a6ab9b1af41805e9b37f19a49735283c81840285a0c24a2c996ee6a36daf2a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/deserialisasi.un",
+      "size": 1354,
+      "sha256": "6e61c60cbb3a96f13a5fb034bbf76c2976145c7a943f4fc929961b696a85034c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/desimal.un",
+      "size": 1848,
+      "sha256": "0f2b769fb85db4ebdab1884867f3f4ba0e3f7a18b7c54807e3976de6934365f9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/diagnostik.un",
+      "size": 458,
+      "sha256": "3c7805f6ced941f3235ea694d34af14659c7864179bb07c95605504452535843"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/direktori.un",
+      "size": 543,
+      "sha256": "33394b40656b6bbab155cf86add615b737614b6e91cda02a7c6d05c8b2e52dad"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/dns.un",
+      "size": 2723,
+      "sha256": "9ee013673b238c29507a14e34c45d08bbba94275191019881e1501d12bd1f83c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/durasi.un",
+      "size": 817,
+      "sha256": "797e019f37ed1c3b864e5b14a99a9b3eb5a2b798b696470572cb914ee1aa9581"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/efek.un",
+      "size": 701,
+      "sha256": "e9ed7101425b160837b3efa895769a9b76edb85fb95aeef8cf24aa00668ef84f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/ekspresireguler.un",
+      "size": 1515,
+      "sha256": "d6c8e85cfdc00374a80919b7d27f955a289ecc2d9847eec21bec36e434a836c4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/enkripsi.un",
+      "size": 2632,
+      "sha256": "23f3eac6cceeeb327244328c7b0184a7ed0db2716389b6080b66d5c78e5d4d16"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/formatbiner.un",
+      "size": 671,
+      "sha256": "c55891c7856931f7749fca8d5ca8db8b235b5dd6cd34626a68608deed7cf0179"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/formatteks.un",
+      "size": 2617,
+      "sha256": "a3a3926d89057e641a68e5f60d907781cb67d632dce216e87fb427bfec94a23c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/formatwaktu.un",
+      "size": 2153,
+      "sha256": "dfe8d48e3abf80c109a97ae4f6995361f67d2783087682afed1c120064aab87c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/fungsi.un",
+      "size": 1867,
+      "sha256": "cc64d8206e6095495bfe653bbc1e152dae18d64afb905bd32c0bebfe7dbae0a3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/gaya.un",
+      "size": 866,
+      "sha256": "9966f8871cf2924f5fb61e1e2666fbc32fc31007a239e6fa4bbe473ed695adc2"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/geometri.un",
+      "size": 530,
+      "sha256": "f4a290427b6eb6464bc3c3cee6a2ed42998c3bb40248847d7e0487446d6d1c0f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/graf.un",
+      "size": 1700,
+      "sha256": "3ed60128e1125f8c58e408a0d87dfdfc16653d5c4f856d978277424f398b4b82"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/grafis.un",
+      "size": 2427,
+      "sha256": "a424323ff9ba4569525be5c28bf658cb9afa47f981453abc02db7cb5e82c8c10"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/hash.un",
+      "size": 630,
+      "sha256": "b4b3bb4e8daa741f0e101cc0f31583325ac37aa4ddec2c057680085276ce0ebd"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/hasil.un",
+      "size": 739,
+      "sha256": "df80bd94101b2498c94868cd71981c047f0a1b84ce02a1f4c7be44cce2037b7b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/hasiltertunda.un",
+      "size": 1031,
+      "sha256": "bc721286826f2f9d4f70711c7a562d7cc0f6118653178973a4f6e4d455b57cac"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/himpunan.un",
+      "size": 1258,
+      "sha256": "606802644cf9803ebbc45f53cdd05185684451e01ab8fd5a68994a573a743c93"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/hkdf.un",
+      "size": 1184,
+      "sha256": "9454869980e4ab5c57c0571551db92bf9fbeb32e7e3bc11efeef2a6123aaf8d0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/hmac.un",
+      "size": 7797,
+      "sha256": "f6359b86f0ef4c4563a5918a00332a8a9d624a34a86f78d7f659c6f4d1e1b382"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/html.un",
+      "size": 1431,
+      "sha256": "956f32d8b3687a945c5d0f9a558bf6a15b4846b509d6ff3f362c2c74d49e607c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/http.un",
+      "size": 1604,
+      "sha256": "e736b970a3c3a3c60c15ddfefad5ac0bc5545b65c785973b7da49d18cc56cd64"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/identitas.un",
+      "size": 1088,
+      "sha256": "5e3e27af07128ff5d4ea11392369629d1a7cf737feeb0392644d3da423d627e5"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/indeks.un",
+      "size": 1164,
+      "sha256": "d65d53a66cf7120ce0a2bd849e607e15fd93afa9d3f27f9ee7454ae5e312062f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/ip.un",
+      "size": 702,
+      "sha256": "756d1eccc0299057df3f7fbe3c0e2609a61f6af45ad5ea39ef1ea870ad0f00c5"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/ipv4.un",
+      "size": 2076,
+      "sha256": "cd92e793a3b9c010a67a3aeb36b59f282f019cf8ebdb71e046f430e7a579e7fa"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/ipv6.un",
+      "size": 2625,
+      "sha256": "60bb2ef8520aa691843248cbebf5a886ee46306716a11dad218808e2305dac02"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/izin.un",
+      "size": 441,
+      "sha256": "e8cd9471d8d34a706a5af99877da48dc4b3ee7722831f1c2302a032fd53c8850"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/jalur.un",
+      "size": 2244,
+      "sha256": "93b49543b0bc36d1a751dbdcf66699471f7b8d53f0d77da4c370c22268723632"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/jammonoton.un",
+      "size": 355,
+      "sha256": "404edf09c53a7add9d564ab99f733c6219ce20e5bdbaeed919ec7962a6f26769"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/janji.un",
+      "size": 893,
+      "sha256": "b102eb8ed7930ec8bc6efe34faf8e4334090234834d24db8959a9bebd0b7f096"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/jaringan.un",
+      "size": 4123,
+      "sha256": "cf77226bd1554faec9bdfbd66bda3967bbaf958ba5b501a6641ea825b7007bac"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/jejak.un",
+      "size": 731,
+      "sha256": "bd5c7668032e42e720c139e496907db0a400785a1a25a137b33d237b1c050e24"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/json.un",
+      "size": 2419,
+      "sha256": "f6e02fe2b082cd4dd689a51ed02a60b165938106d70be9459c88c7a6739e7879"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kalender.un",
+      "size": 897,
+      "sha256": "086a4855cfa7777ab719f41554355c550deffb14a6f95ac6cade66050c6e6dce"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kamus.un",
+      "size": 1562,
+      "sha256": "09f5e5d9e575949f1e960e862e75115fba5e02238a49fcde31286eb714c616fa"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kanal.un",
+      "size": 2664,
+      "sha256": "0b6d5b9d524da8f910c9a9fbb42c0f5bff57645af415cf72cfb6950e5ade15f3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kantor.un",
+      "size": 6270,
+      "sha256": "5f1c38535cda3ebf50da912ba2bf7e05822fdea7de38a84a86b006dadb635159"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/karakter.un",
+      "size": 1542,
+      "sha256": "f914e3697909b68f4950d67fd7214a9ac3e7a3da1268593815a96290aff00d70"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kelompoktugas.un",
+      "size": 964,
+      "sha256": "5455046512b7569594e9ccb9a9b34f307ea0a103308f781917f10375b71fbd7a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kepala.un",
+      "size": 1526,
+      "sha256": "29f472d569fa985b568512acc9b37c2aecd369c8ece951eb8d27db032a3e8782"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kepemilikan.un",
+      "size": 723,
+      "sha256": "c1a7ca3f81df68c56895730f9197ea3524b1d8f80fcaf60295e29ad3da95b619"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kesalahan.un",
+      "size": 723,
+      "sha256": "7a07927701be90150c13fa977056be213d8cccb77d68b73348dad7b0d62dab74"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/keselarasan.un",
+      "size": 257,
+      "sha256": "b3328b371b032f34fe1ec9d0e0d1cd41079bbb367f89835fed86e9c61a3f6cac"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/keteranganberkas.un",
+      "size": 940,
+      "sha256": "9acb125986f1dc624ee111ddcada231a5b27196252dccf6e60e4d0d7df20afb9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kolasi.un",
+      "size": 791,
+      "sha256": "035831b5955e174b68ab2edf5eb8347626272c27402ddd632a70dd3a54118477"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/koleksi.un",
+      "size": 1407,
+      "sha256": "f6bc14e9115f2510307a53dbd4c1a5b20df9a63761c95868ee66b0a9cdf0fe4f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kompleks.un",
+      "size": 772,
+      "sha256": "468574224575ab91c995246bd570e224937f138d41195c908616d61eae0bf6e0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kompresi.un",
+      "size": 1694,
+      "sha256": "5b48e2293a9de11bf760d3dc87960a27af802d03d3943e5e882ae8115b8a8749"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/konfigurasi.un",
+      "size": 1283,
+      "sha256": "a04cde96bce97d9f4e2938252b71930d7d87a4595310c0f56242e92fa627f83b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/konkurensi.un",
+      "size": 1266,
+      "sha256": "020530349981478f64e4b63a833b1bae9cae21dbd81b926375b6392eea843933"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/konstanta.un",
+      "size": 321,
+      "sha256": "2c14cc53df6e92f0b44c8631a04a88185941451857456679ec70470cfd6b8a55"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/konversi.un",
+      "size": 3213,
+      "sha256": "a557da9f0595a7e4e6c3ea282b1adb3e1976e1d73ee638341f173d4118c8895a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/konversisatuan.un",
+      "size": 500,
+      "sha256": "19ef66e7fc1a3ab2f70325db97d0be9086156ccfa5ffb16c5de954ed0df0c370"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kripto.un",
+      "size": 1277,
+      "sha256": "6924e6acd8caffeaecd3cb05846eecc09e26a1a922aed766e4512dc6ba9cff48"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kuki.un",
+      "size": 1314,
+      "sha256": "b7a00f9d74db212afb13432e65f5605468c988441115e4bb8a61409e6878eadc"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kunci.un",
+      "size": 117,
+      "sha256": "c6b8114dcc3fd372e29dece4b268dd5fe529cf4739cbf38b30d6096448fcbde7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kuncitimbal.un",
+      "size": 1349,
+      "sha256": "ef139f12043dad958e19d09a4122e660270d6c87b8782068cfa9208cd4a5aa60"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kursor.un",
+      "size": 779,
+      "sha256": "e009c31e3632b499704cf9109c58b1a0b309aa9e08845d097ea7f5678c3820f0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/kurva.un",
+      "size": 6091,
+      "sha256": "c857cb14886ce4c4900d0aad4ec99807c6949aeb2bfb484b12ace10ebe31038a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/larik.un",
+      "size": 880,
+      "sha256": "6c450359c50f7692650bfd98cdaa0c683969bcd91c1188881905e5e15eef48af"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/layar.un",
+      "size": 1818,
+      "sha256": "61564406c37a46fd872ec8b6cf376ba588e8446b821d2b4670c9c3d091012d08"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/lingkungan.un",
+      "size": 1642,
+      "sha256": "dc59f74eaf0db3ed86adc821239c36860a8baff44a8b3a11773c4666eae28d95"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/linux.un",
+      "size": 2520,
+      "sha256": "867f4a6f7ead4dd0a6e04e9a5f9676d7945d72eb7b96a6c8d748989dddc2f877"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/lokal.un",
+      "size": 1197,
+      "sha256": "17d5ea4181f44460a8d581a4809ffb8ce730cfc51f95e87469c12ef7dddea1fe"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/matematika.un",
+      "size": 1612,
+      "sha256": "da8f3e8ce55fca24a4ece87a6f320b9c2c486844ab9c702ca161f3b570d5cf15"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/matriks.un",
+      "size": 1591,
+      "sha256": "72c66d75a463fd733e1a0b050ec9c2c2bb0c618bfbb2949bdb785abaffb23c89"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/matriksangka.un",
+      "size": 1399,
+      "sha256": "cceb19160f100eaca5387729a3519c87d37c5ae9533cca53d2ef1c6bc0a3bdd8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/memori.un",
+      "size": 333,
+      "sha256": "4fe727c45e5e1afb3c8444147d54b8e310ce9513db0c2c0bb53e3c0964f0253a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/mengambang.un",
+      "size": 3413,
+      "sha256": "ca3a191f749d7e0e3cfbe316fdfa87aa0f97257c07f38353a7b9b91d2186816d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/metadata.un",
+      "size": 2034,
+      "sha256": "393959edcd7e8497e6f83ca14ec2654ec6423cb967da6ce2a78b98629a620ef5"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/migrasi.un",
+      "size": 869,
+      "sha256": "34899f0263979225a7a8a8dfe490ccd1d9081170672c6d6216e5e44148dca2c4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/nilai.un",
+      "size": 733,
+      "sha256": "17c013e3b148f6a482b4610548ca6071c305091d10e0f9ccd2d0d511f8587e07"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/nilailokalperutas.un",
+      "size": 1473,
+      "sha256": "02628b9a8e1a72fdbae2907a428365cec16fb242aa5edcded3dffef65a921ed4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/normalisasi.un",
+      "size": 798,
+      "sha256": "e42dd864bbcfe5bdcdb9bc3e18514eb6d6358895c2a0b81d982fe93974d9f524"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/numerik.un",
+      "size": 908,
+      "sha256": "c42fc3bc8345d26892aaf983401994bd178927143ff6e7793f6e1c0dd4bfb3d8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/operator.un",
+      "size": 672,
+      "sha256": "0343466979eb29ac9701fcc5cf48c95d349fb08c3f029e721762ebd796a17035"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/opsional.un",
+      "size": 500,
+      "sha256": "edf6ec10bac62a43a92bcbf611cb7d7718cd047dab2125beb7bd3b6d142ac836"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/optimasi.un",
+      "size": 763,
+      "sha256": "909e760a234c3ce75cd4cb76bc317bec4e84860841f89bf63f79d272af6bc157"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/otorisasi.un",
+      "size": 960,
+      "sha256": "899fcb43a7e58809d6243fab434f1c29b096496deffd93a3ad261fa354c7847b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pasangan.un",
+      "size": 312,
+      "sha256": "7d9c102d5971d8fa1b3f1ff59470629449fb94307961d1b0f36a21d5bbc43727"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pbkdf.un",
+      "size": 948,
+      "sha256": "0a1609c6ea13b54de6460e86ed15d8d56902bd0f2b84e3a7c6fece7526ffcc03"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pecahan.un",
+      "size": 1422,
+      "sha256": "f8dc1d5438b43721b988b7ce03edf94923bc608a360cb29c59d7e38f5d43415c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pecahanangka.un",
+      "size": 700,
+      "sha256": "71be7da89b0a38076d5e9606f93adaf8f3c30c23575c33813146000e35628040"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pekerja.un",
+      "size": 1916,
+      "sha256": "b64fc35aa9eb7841ae95d2c9463047949cd9851b0f11ecd19a1030745ee82d8c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pemanggilbalik.un",
+      "size": 1398,
+      "sha256": "622a80e0a008ad2956a079cb1bf996f31fdb6ecf67f0175588085431b3c60823"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pembaca.un",
+      "size": 1415,
+      "sha256": "6d8fa56c3d1980adacbc11ece8633ddff546204f6a649be15c232942bc0d21d6"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pembentukteks.un",
+      "size": 1273,
+      "sha256": "0186ca8be3e358b0f01307dcf689e19a293da6f529a782e000b04c7dfae9702c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pemecahan.un",
+      "size": 1382,
+      "sha256": "f8880295a9e3dd1785a811da9b54f9e7d926366d1b380b0d7472cf185e6e8da3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pemeriksadata.un",
+      "size": 1833,
+      "sha256": "9a5c7824004981d0216b20fd9770ddd525f571c72d247255a2a66bc7495c7a20"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pemetaan.un",
+      "size": 998,
+      "sha256": "a3d1e620d1697d9d7203e220e313c29e94571025800ab7d694b909051b3ca1cf"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pemetaanberkas.un",
+      "size": 741,
+      "sha256": "3aaa777273bf4c4d4357092aa4d6c10fe116571aeef093ddc45d785615ebad22"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pemisahteks.un",
+      "size": 1548,
+      "sha256": "32908dbf0fbf9822c267b525059bfd493af320b570c1210e224a251ac86bc267"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pencarian.un",
+      "size": 801,
+      "sha256": "cc11fd49087c6f0b2517f06e67409ec13190d3b13c75e0d85ab9e4aeca29a97e"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pencatatan.un",
+      "size": 604,
+      "sha256": "b099461ee0ca4a0e06ad5b52d464c48127d8a1aa0c2090db2786d6403cba437f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penegasan.un",
+      "size": 586,
+      "sha256": "785a6fc8e1ab52f20eb9330a1e229fbac2a1c3cef71f0af103b4651fc4ef9cdf"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengamatan.un",
+      "size": 623,
+      "sha256": "6ca745b623ea777d03e1f8fdf0ac68101110f048d71f1e7da18e3fa5404c0788"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengecualian.un",
+      "size": 463,
+      "sha256": "aa49ec40cb040b140f4400d7a751894262dbed9533f059b401347392a80248c3"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengelompokan.un",
+      "size": 979,
+      "sha256": "0d95241f3be5a38b28ae6adc82dfd2ecb92148bd295387bd6ccf94d63ddceac1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penggabungan.un",
+      "size": 1178,
+      "sha256": "d8f6e75e4d2019e5cbc4d178424d08544c227c05bed4cd42a2f2400800539ca7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penghalang.un",
+      "size": 1027,
+      "sha256": "7c55c387a7782eecad21077f406006975beb8d2d54b813f0f763c159dcefafef"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penghentian.un",
+      "size": 319,
+      "sha256": "f4b7d9805510617e13598d62b7be016545dc78ef32c233c40e3498755fd04a0b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penghitungwaktu.un",
+      "size": 577,
+      "sha256": "180647cdb58f50cd5f83866b811863e822091ec5262c5120f78d39be419a902d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengingat.un",
+      "size": 1622,
+      "sha256": "de3c28071e55ffd07214789d2196c2f51b506fd9a906bd810e64531faae3a257"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengodean.un",
+      "size": 2734,
+      "sha256": "c000271cd95e472085d5ab1a10dfce015dbef96d1e60a57db2cec1ad4eaa1138"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengujian.un",
+      "size": 450,
+      "sha256": "7780196c300a41db2691fda7259fd5413a211d23379ed71ab61f40f0161d3949"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengukuran.un",
+      "size": 492,
+      "sha256": "dad5b53ccb7bab3e6d09c5d5ea88deb95017c4bfb30ce1a67c440b21cf4e169a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengulang.un",
+      "size": 699,
+      "sha256": "1bd61838ee8c5e2015deb61e9cf81c6a1370deff150562df6fd050881f31d72e"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penguncianberkas.un",
+      "size": 425,
+      "sha256": "d29da716386106178a06674fb80a5bd0e73e590eb17034373bbbb3326e526af4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengurai.un",
+      "size": 2650,
+      "sha256": "e490ae50b9c404ba96468327253389816df5d8ec2721141144d09e689b7fa376"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penguraianwaktu.un",
+      "size": 1507,
+      "sha256": "682c4d6ec213413628631bf605a13b0805fc0ada4484e7550d212c27a1e5722f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pengurutan.un",
+      "size": 1079,
+      "sha256": "73bd01fdb1ea6fb71ab95a2f0088177aed89e390fe17afb5cdfa334033e2c58b"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penjadwal.un",
+      "size": 1370,
+      "sha256": "e80241cb7fcfc97c77d4f463e47de650611ad8c86553486689cdb1a97e48bf25"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penulis.un",
+      "size": 482,
+      "sha256": "68e4f21cf7564f45a4413835cc25e9373fdc310193544026b2ccbff7d5021ad8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penunjuk.un",
+      "size": 443,
+      "sha256": "f06ee68f51ebd684a5044bc34c50ac23ff0ecef03bd32c10edf16fad9f6f427d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penutupan.un",
+      "size": 654,
+      "sha256": "3a2245d7cdb714a4b9da922295c672322618f61412da1dac288389996ae73fb1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penyangga.un",
+      "size": 1465,
+      "sha256": "168b59a5f4e8ab9470a8c8f5f93473e1b512cc8ad916acc054b3b0403277eb75"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penyaring.un",
+      "size": 1244,
+      "sha256": "ad84cee3777b66aed1a3fbd6c07a92d616e6079f2be73daad5bb39ee3cbcc6da"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penyimpananjarang.un",
+      "size": 1141,
+      "sha256": "64c4b5cad6f34df1e39a58de0484db6a1a440e508097500ef924090759bacaa2"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/penyusur.un",
+      "size": 931,
+      "sha256": "5043b383fa85a15144101ea360cd2979c6398b3fdeaba31ab91e46c69dadda47"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/perantara.un",
+      "size": 1490,
+      "sha256": "908b68d74f87a5ca3571b475d19262c038a5503cc6e6f102302930db910efac8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/perbandingan.un",
+      "size": 1056,
+      "sha256": "8b70caa849e1160f6041ac730d99766304626ab47e06d3f56cd15f072d114b51"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/permintaan.un",
+      "size": 2398,
+      "sha256": "c733cf613459d7c935d8f482b7540efb67d155cec4a7ae871f0f05b26f94f2c4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/perubahanberkas.un",
+      "size": 906,
+      "sha256": "b9e08f8e6284cd36a24752e4fa74d2639b101c342af37917033b6cf9830cc7ca"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/perusahaan.un",
+      "size": 11872,
+      "sha256": "f360e7126b2e4311495d06a93454790c13c9050fdb9dabc9ab6afc0cae6777be"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pesan.un",
+      "size": 443,
+      "sha256": "339bc186266d5504c45fafb5e7ce86007e7a856e505d832e154ef9cc101876b0"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/peta.un",
+      "size": 1628,
+      "sha256": "f80328f07ea094c26878b5eb9086af192c34f837085b42d74435a2981a0e51de"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pohon.un",
+      "size": 2172,
+      "sha256": "c3f365399a5a90fbe721ee17061fc1ea53f276a02f96917910425380a9039c29"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/pola.un",
+      "size": 911,
+      "sha256": "64a949e8b7acb8f2a386b81bad2d0175908e5f3c16d86d3610a4dc6a4593ccba"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/presisi.un",
+      "size": 443,
+      "sha256": "687e659504b16c7acfe71f9a8b44e1665c220d021201e687ee3df6b8a3e98f4d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/probabilitas.un",
+      "size": 693,
+      "sha256": "d6a66f13e9fe6fece27f1f1869d6baf28050beafe200f56696ea2fe37ba86267"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/profil.un",
+      "size": 882,
+      "sha256": "b734cdeaaf44c6d57fa5ec7726c2a1cb2b9ec36e191a9287c1b217dd62de93d7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/rahasia.un",
+      "size": 570,
+      "sha256": "7d4af18c23055a1b6791040a63b3a115d6fca5a91003fba4d4bfd58b6200838a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/referensi.un",
+      "size": 385,
+      "sha256": "2962195c1f8efef4403f0bbbc6180048814407e00c9764ec5f82db80f68dfbda"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/refleksi.un",
+      "size": 1904,
+      "sha256": "5740f5d3ce6c3265639ab9bab1a22a2af8ae666224d9b867732e8d01f3d1b902"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/rentang.un",
+      "size": 561,
+      "sha256": "e27ed4d8bde8ce31d23b6394daffc2f68825152872219acafacdd5e1e62cb9f5"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/rentangiterasi.un",
+      "size": 701,
+      "sha256": "470afaf7bb21e2d461b8ae8346daa6b27c4ced95aa7b79622f547307eef572f7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/respons.un",
+      "size": 1661,
+      "sha256": "5df81e721168b9e2dea4198fdc00b2629d73d7c9805d746dbe30b816cca3d9fa"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/sandi.un",
+      "size": 777,
+      "sha256": "86bca1f31c96ae6cc773a153b47aeff813dba30eb4c5a8b0fa51c9618cb6e9a7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/sapa.un",
+      "size": 105,
+      "sha256": "a39c22ceb08b72f17fb8ccc0b27383fa592e4837651dd796b332d521a5535e3f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/semafor.un",
+      "size": 872,
+      "sha256": "1c92c00c91fadf9d7b359fc08e3590931ec2d8ad950c158430b7cde84d0e3452"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/sementara.un",
+      "size": 238,
+      "sha256": "cc1e4281d00f5d4764171b9a7a821915c422097aafa8fd219150951ea4b78f41"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/serialisasi.un",
+      "size": 944,
+      "sha256": "d9349747144e5a13b88e515a38a7b28989831fbf1799ed9128600e68112e3863"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/sertifikat.un",
+      "size": 1821,
+      "sha256": "21f2672ecb90c4fa7d619734d9446827821d628147c713bee7ba09549d07f353"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/simpul.un",
+      "size": 858,
+      "sha256": "25c1ff03ee05ebd2a3bba50adf556ff0f6fcd5c8ecd541a47c73ca0ced764b8c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/singgahan.un",
+      "size": 1696,
+      "sha256": "f5fce0ce4189603cd9d1dc6b42cd993c93cf389dd3bcfe4717cc3b0883115b7c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/sinkronisasi.un",
+      "size": 1505,
+      "sha256": "314aeaf175b053900037eda81c7a286327acb94aad1071aa4434c6b46f99edc1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/sinkronwaktu.un",
+      "size": 434,
+      "sha256": "a722cec1f46ba3fa0faafb137477abbe7bf3882d40fe20266ef9e15c058ae498"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/skema.un",
+      "size": 1545,
+      "sha256": "f172aff5cff388cb5df9fe1746bb279e8fd9126656056636bb49e466ea1bf268"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/soket.un",
+      "size": 1352,
+      "sha256": "750c5cef483dad9db13d01af0066dac74c16f281569c73e5e98567b45339c387"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/soketweb.un",
+      "size": 1889,
+      "sha256": "69155a4bfabcaf730aae0b3162ffa483a5b70a0e064e3720dce8120390f87d2a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/sql.un",
+      "size": 2062,
+      "sha256": "8aef7a665254eb8384dd4a6f59f90bf665cbb949f98d6f67c1ac8405341d706a"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/statistika.un",
+      "size": 1534,
+      "sha256": "de97a57f3f23b9910a148deb13fea2ae95bd0d74b55d929ffdbaf5107e62c8f7"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/suratelektronik.un",
+      "size": 1980,
+      "sha256": "b388b91b9fed31d51608c36be633924967d1fa5e12893c8933afd9044db4b079"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tabel.un",
+      "size": 1002,
+      "sha256": "d18b948e9b120691ef0e969fb641c6c9cc38e485f24334d0d50716e31e6615be"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tandadigital.un",
+      "size": 21551,
+      "sha256": "9e868a31e6f6e59f918c00fff4270ed5882c80e59eeb3fbb2e91d2b6eafcb732"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tanggal.un",
+      "size": 1829,
+      "sha256": "0b4a29126d29e1a435dd97d5a5e946ad4ed2ef84987bdc69588865ea0caa330d"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tataaksara.un",
+      "size": 658,
+      "sha256": "7ee226253c0756465febde522e78a17c3e0583197ec530e311f02d9a5c0993ef"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tcp.un",
+      "size": 682,
+      "sha256": "b5495bd4b9435a3c16d9ca581e48d8af4fd56d3cf71925729157f6bbd2fd0054"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/teks.un",
+      "size": 6957,
+      "sha256": "27aa26d5253682f8f115c0649dba698045ec53cd39b05c7cef78f933514e347c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/templat.un",
+      "size": 1922,
+      "sha256": "3c023c6344244d47128fed790ee3182faa6ee56daf5bc52d0335cd33d0cbecbe"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/terminal.un",
+      "size": 1266,
+      "sha256": "849d62293dd950ad90dda1893228756fc4decf4b528add060cefe48a2abde2f9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tipe.un",
+      "size": 1188,
+      "sha256": "0c72be47fc05dba9e9a2a4d2ada0ebcef8bf89625b268a1acf424c0986646e4c"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tipemedia.un",
+      "size": 1720,
+      "sha256": "46732b21e7284f71be1a3c08008fec52d65161452b2180a3707b1646d6fd76ed"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/token.un",
+      "size": 1256,
+      "sha256": "e7ddfcdb7e7b67b378d24957550b1042680a06d5dea97b348f33e4797c327391"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tolokukur.un",
+      "size": 817,
+      "sha256": "d51b5777a891430b59ac8a4e851efd0dcb225261203732edcada644fec5d46ad"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/toml.un",
+      "size": 1602,
+      "sha256": "d266b6d51dc80c43c1f0d68041dcdc9db49ef1d7f0553773f7dbbaea1ccbe0f9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/transaksi.un",
+      "size": 719,
+      "sha256": "3477a5f9344b7767f36fc1819ba789791324991cf97ab9107c53173993bcc376"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/trigonometri.un",
+      "size": 687,
+      "sha256": "f1c904357e9f56d4ca2e9faea316a51d4824f8cefc148be526cbd4e71ea95cf1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tugas.un",
+      "size": 1103,
+      "sha256": "a6bafae4c2481572f3b1a8a165985a32d9257b31c9e52af5646f3bfea9035e3f"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tumpukan.un",
+      "size": 883,
+      "sha256": "88ef0eda367ba92508efda7facb1f98132635096f1fd9801db8f448888e765fb"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/tupel.un",
+      "size": 583,
+      "sha256": "2a980af71658bbf332f94ad68f9aaf0058e6ceef090c4df2d008c0965ec05ca8"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/udp.un",
+      "size": 550,
+      "sha256": "6ce1562621d8be169f27fad001d0796e107110a7ee6c74eb94693b1aed4ea685"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/ui.un",
+      "size": 3396,
+      "sha256": "1a65e39294eadbd270c24aaa53186a16d88f8b0a493119f064a4826523baead4"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/ukuran.un",
+      "size": 1237,
+      "sha256": "e52a82403fa2e69f7bb866fcb95e6f9210cf6d225df077aed578e22554008f01"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/unicode.un",
+      "size": 1024,
+      "sha256": "04c300024e25e7cd5db9bcffd05e20fc029c9a744e4a14cccfa51eef982ceadf"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/uri.un",
+      "size": 3086,
+      "sha256": "bea99edc64bcfea24a4b54bfd2b95a24b8d8f2243d591eb274e9cfdf981206df"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/url.un",
+      "size": 2097,
+      "sha256": "4b6e6279e54011a86e53eaaa22552a2933c9e3d264786b05b6ed2d10096f5511"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/utas.un",
+      "size": 1833,
+      "sha256": "2f5038a8bfa9b1133d712295b3354ae2bb24e9f0454228064d4ada66fbce2981"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/utf16.un",
+      "size": 726,
+      "sha256": "6d8688ac03eca1c9fcc8a3e4bcdc51fabb9f46c39d857bb84af11f637f9c0ac1"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/utf8.un",
+      "size": 1218,
+      "sha256": "b6b146e8aa701615599cda7ee8bb78a8e65b1c389cebc758d6600c7a71ac25f2"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/varian.un",
+      "size": 1010,
+      "sha256": "d3d7d9c24e7f0e147bc02155eb76a4013984a2776d7451903e0b06303b4aaa97"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/vektor.un",
+      "size": 1004,
+      "sha256": "4b47b1519f58366662b6f00f9e8b3ec9c91a4a09da6fda0cebabaf2fd4aee656"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/verifikasi.un",
+      "size": 295,
+      "sha256": "1e880d375a2dc588625304b8c38bc3b9446a0a8c0f735bc030a468063ae0b867"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/versi.un",
+      "size": 858,
+      "sha256": "6c2e3df10c3d51d4030973b9317206dd8eced05448a5dfcb3ee949ceb49973e9"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/waktu.un",
+      "size": 702,
+      "sha256": "90d8bad46cb5189eb945904e74f6f294c28b044b4c1feb9ec90ff7c5b4533b88"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/xml.un",
+      "size": 1785,
+      "sha256": "16693c73dd8bbc2aa117112010c454235edfeaf5472dc66689f5577be0e03a19"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/yaml.un",
+      "size": 1602,
+      "sha256": "ec004859e589a7f15213b8cb2c22fabce0c4b1e10d9ceffb65b3cc095970b94e"
+    },
+    {
+      "path": "arm64/bibit/pustaka/standar/zona.un",
+      "size": 400,
+      "sha256": "1dae3120cbbb2ae8dec4d1e1cf456e0af3ec82001b40c9363f2daf2c77298bcb"
+    },
+    {
+      "path": "tests/135-mini-html.expected",
+      "size": 640,
+      "sha256": "458c78e84e9a251f127e2c8dce5993bd4865c3a200f12717d1f079ff452318bd"
+    },
+    {
+      "path": "tests/135-mini-html.un",
+      "size": 442,
+      "sha256": "12fd6536a64f0f2d21c23936afcc959b8f284dc23879d95359f573026106bc22"
+    }
+  ]
+}

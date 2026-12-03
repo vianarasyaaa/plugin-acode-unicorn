@@ -1,0 +1,205 @@
+# kantor: AI belajar dari nol, bergaya perusahaan. karyawan = neuron lapisan pertama, CEO = keputusan akhir.
+# semua angka desimal disimpan sebagai bit di larik (tahap 1 desimal), jadi fungsi kb_* bantu hitung.
+:fungsi kb_tambah(a, b):
+    buat x = bit_ke_desimal(a);
+    buat y = bit_ke_desimal(b);
+    buat z = x + y;
+    :kembalikan: desimal_ke_bit(z);
+:tutup:
+:fungsi kb_kurang(a, b):
+    buat x = bit_ke_desimal(a);
+    buat y = bit_ke_desimal(b);
+    buat z = x - y;
+    :kembalikan: desimal_ke_bit(z);
+:tutup:
+:fungsi kb_kali(a, b):
+    buat x = bit_ke_desimal(a);
+    buat y = bit_ke_desimal(b);
+    buat z = x * y;
+    :kembalikan: desimal_ke_bit(z);
+:tutup:
+:fungsi kb_bagi(a, b):
+    buat x = bit_ke_desimal(a);
+    buat y = bit_ke_desimal(b);
+    buat z = x / y;
+    :kembalikan: desimal_ke_bit(z);
+:tutup:
+:fungsi kb_dari_bulat(n):
+    buat z = jadi_desimal(n);
+    :kembalikan: desimal_ke_bit(z);
+:tutup:
+:fungsi kb_ke_bulat(a):
+    buat x = bit_ke_desimal(a);
+    :kembalikan: jadi_bulat(x);
+:tutup:
+:fungsi kb_pecahan(n, d):
+    buat x = jadi_desimal(n);
+    buat y = jadi_desimal(d);
+    buat z = x / y;
+    :kembalikan: desimal_ke_bit(z);
+:tutup:
+:fungsi kb_kurang_dari(a, b):
+    buat x = bit_ke_desimal(a);
+    buat y = bit_ke_desimal(b);
+    :jika x kurang dari y:
+        :kembalikan: 1;
+    :tutup:
+    :kembalikan: 0;
+:tutup:
+:fungsi kb_mutlak(a):
+    buat x = bit_ke_desimal(a);
+    :jika x kurang dari 0.0:
+        ubah x = 0.0 - x;
+    :tutup:
+    :kembalikan: desimal_ke_bit(x);
+:tutup:
+# keputusan karyawan: x / (1 + |x|)
+:fungsi kantor_aktif(a):
+    buat x = bit_ke_desimal(a);
+    buat m = bit_ke_desimal(kb_mutlak(a));
+    buat z = x / (1.0 + m);
+    :kembalikan: desimal_ke_bit(z);
+:tutup:
+# turunan: 1 / (1 + |x|) pangkat 2
+:fungsi kantor_turunan(a):
+    buat m = bit_ke_desimal(kb_mutlak(a));
+    buat q = 1.0 + m;
+    buat z = 1.0 / (q * q);
+    :kembalikan: desimal_ke_bit(z);
+:tutup:
+# peta isi kantor: k[0] banyak masukan, k[1] banyak karyawan, k[2] laju belajar, k[3] 1 = karyawan dibekukan, k[4] undian
+:fungsi kantor_loker(k, jenis):
+    buat n = k[0];
+    buat h = k[1];
+    buat w1 = 8;
+    buat w2 = w1 + h * (n + 1);
+    buat z1 = w2 + h + 1;
+    buat a1 = z1 + h;
+    buat z2 = a1 + h;
+    buat a2 = z2 + 1;
+    buat g1 = a2 + 1;
+    buat ujung = g1 + h;
+    :jika jenis sama dengan 0:
+        :kembalikan: w1;
+    :tutup:
+    :jika jenis sama dengan 1:
+        :kembalikan: w2;
+    :tutup:
+    :jika jenis sama dengan 2:
+        :kembalikan: z1;
+    :tutup:
+    :jika jenis sama dengan 3:
+        :kembalikan: a1;
+    :tutup:
+    :jika jenis sama dengan 4:
+        :kembalikan: z2;
+    :tutup:
+    :jika jenis sama dengan 5:
+        :kembalikan: a2;
+    :tutup:
+    :jika jenis sama dengan 6:
+        :kembalikan: g1;
+    :tutup:
+    :kembalikan: ujung;
+:tutup:
+:fungsi kantor_undi(k):
+    buat r = (k[4] * 1103515245 + 12345) bitdan 2147483647;
+    ubah k[4] = r;
+    buat v = r - r / 2001 * 2001 - 1000;
+    :kembalikan: kb_pecahan(v * 8, 10000);
+:tutup:
+# buka kantor baru: masukan = jumlah angka masuk, karyawan = jumlah karyawan, biji = benih undian
+:fungsi kantor_buka(masukan, karyawan, biji):
+    buat k = larik(8 + (karyawan * (masukan + 1) + karyawan + 1 + 4 * karyawan + 8) + 40);
+    ubah k[0] = masukan;
+    ubah k[1] = karyawan;
+    ubah k[2] = kb_pecahan(1, 10);
+    ubah k[3] = 0;
+    ubah k[4] = biji;
+    buat w = kantor_loker(k, 0);
+    buat u = kantor_loker(k, 2);
+    :selama w kurang dari u:
+        ubah k[w] = kantor_undi(k);
+        ubah w = w + 1;
+    :tutup:
+    :kembalikan: k;
+:tutup:
+:fungsi kantor_laju(k, atas, bawah):
+    ubah k[2] = kb_pecahan(atas, bawah);
+    :kembalikan: 0;
+:tutup:
+# kursus (fine-tuning): karyawan dibekukan, cuma CEO yang belajar. 0 = semua belajar lagi
+:fungsi kantor_bekukan(k, tutup):
+    ubah k[3] = tutup;
+    :kembalikan: 0;
+:tutup:
+# kerja: karyawan menilai masukan, CEO memutuskan. mengembalikan bit keputusan CEO
+:fungsi kantor_kerja(k, x):
+    buat n = k[0];
+    buat h = k[1];
+    buat w1 = kantor_loker(k, 0);
+    buat w2 = kantor_loker(k, 1);
+    buat z1 = kantor_loker(k, 2);
+    buat a1 = kantor_loker(k, 3);
+    buat j = 0;
+    buat i = 0;
+    buat s = 0;
+    :selama j kurang dari h:
+        ubah s = k[w1 + j * (n + 1) + n];
+        ubah i = 0;
+        :selama i kurang dari n:
+            ubah s = kb_tambah(s, kb_kali(k[w1 + j * (n + 1) + i], x[i]));
+            ubah i = i + 1;
+        :tutup:
+        ubah k[z1 + j] = s;
+        ubah k[a1 + j] = kantor_aktif(s);
+        ubah j = j + 1;
+    :tutup:
+    ubah s = k[w2 + h];
+    ubah j = 0;
+    :selama j kurang dari h:
+        ubah s = kb_tambah(s, kb_kali(k[w2 + j], k[a1 + j]));
+        ubah j = j + 1;
+    :tutup:
+    ubah k[kantor_loker(k, 4)] = s;
+    ubah k[kantor_loker(k, 5)] = kantor_aktif(s);
+    :kembalikan: k[kantor_loker(k, 5)];
+:tutup:
+# evaluasi kinerja: CEO ditegur sebesar selisihnya, teguran diteruskan ke karyawan. mengembalikan selisih (bit)
+:fungsi kantor_evaluasi(k, x, target):
+    buat n = k[0];
+    buat h = k[1];
+    buat w1 = kantor_loker(k, 0);
+    buat w2 = kantor_loker(k, 1);
+    buat a1 = kantor_loker(k, 3);
+    buat g1 = kantor_loker(k, 6);
+    buat laju = k[2];
+    buat keluar = kantor_kerja(k, x);
+    buat selisih = kb_kurang(keluar, target);
+    buat d2 = kb_kali(selisih, kantor_turunan(k[kantor_loker(k, 4)]));
+    buat j = 0;
+    buat i = 0;
+    :selama j kurang dari h:
+        ubah k[g1 + j] = kb_kali(kb_kali(d2, k[w2 + j]), kantor_turunan(k[kantor_loker(k, 2) + j]));
+        ubah j = j + 1;
+    :tutup:
+    ubah j = 0;
+    :selama j kurang dari h:
+        ubah k[w2 + j] = kb_kurang(k[w2 + j], kb_kali(laju, kb_kali(d2, k[a1 + j])));
+        ubah j = j + 1;
+    :tutup:
+    ubah k[w2 + h] = kb_kurang(k[w2 + h], kb_kali(laju, d2));
+    :jika k[3] sama dengan 0:
+        ubah j = 0;
+        :selama j kurang dari h:
+            ubah i = 0;
+            :selama i kurang dari n:
+                ubah k[w1 + j * (n + 1) + i] = kb_kurang(k[w1 + j * (n + 1) + i], kb_kali(laju, kb_kali(k[g1 + j], x[i])));
+                ubah i = i + 1;
+            :tutup:
+            ubah k[w1 + j * (n + 1) + n] = kb_kurang(k[w1 + j * (n + 1) + n], kb_kali(laju, k[g1 + j]));
+            ubah j = j + 1;
+        :tutup:
+    :tutup:
+    :kembalikan: selisih;
+:tutup:

@@ -1,0 +1,115 @@
+# fungsi hitung untuk jenis desimal: akar, eksp, ln, sin, cos, tanh, sigmoid. dihitung pakai deret, ketelitian sekitar 12 angka.
+:fungsi :desimal: des_mutlak(:desimal: x):
+    :jika x kurang dari 0.0:
+        :kembalikan: 0.0 - x;
+    :tutup:
+    :kembalikan: x;
+:tutup:
+# akar kuadrat (Newton). nilai negatif dianggap 0
+:fungsi :desimal: des_akar(:desimal: x):
+    :jika x kurang dari 0.0 atau x sama dengan 0.0:
+        :kembalikan: 0.0;
+    :tutup:
+    :desimal: t = x;
+    :jika t lebih dari 1.0:
+        ubah t = x / 2.0;
+    :lainnya:
+        ubah t = 1.0;
+    :tutup:
+    ulang i dari 1 sampai 70:
+        ubah t = (t + x / t) / 2.0;
+    :tutup:
+    :kembalikan: t;
+:tutup:
+# e pangkat x
+:fungsi :desimal: des_eksp(:desimal: x):
+    :jika x lebih dari 700.0:
+        ubah x = 700.0;
+    :tutup:
+    :jika x kurang dari 0.0 - 700.0:
+        ubah x = 0.0 - 700.0;
+    :tutup:
+    :desimal: kali = x * 1.44269504088896;
+    :desimal: setengah = 0.5;
+    :jika kali kurang dari 0.0:
+        ubah setengah = 0.0 - 0.5;
+    :tutup:
+    buat n = jadi_bulat(kali + setengah);
+    :desimal: r = x - jadi_desimal(n) * 0.693147180559945;
+    :desimal: suku = 1.0;
+    :desimal: jumlah = 1.0;
+    ulang i dari 1 sampai 18:
+        ubah suku = suku * r / jadi_desimal(i);
+        ubah jumlah = jumlah + suku;
+    :tutup:
+    :desimal: hasil = jumlah;
+    :jika n lebih dari 0:
+        ulang i dari 1 sampai n:
+            ubah hasil = hasil * 2.0;
+        :tutup:
+    :tutup:
+    :jika n kurang dari 0:
+        ulang i dari 1 sampai 0 - n:
+            ubah hasil = hasil / 2.0;
+        :tutup:
+    :tutup:
+    :kembalikan: hasil;
+:tutup:
+# logaritma natural. x harus lebih dari 0 (kalau tidak, hasilnya 0)
+:fungsi :desimal: des_ln(:desimal: x):
+    :jika x kurang dari 0.0 atau x sama dengan 0.0:
+        :kembalikan: 0.0;
+    :tutup:
+    buat k = 0;
+    :selama x lebih dari 1.5:
+        ubah x = x / 2.0;
+        ubah k = k + 1;
+    :tutup:
+    :selama x kurang dari 0.75:
+        ubah x = x * 2.0;
+        ubah k = k - 1;
+    :tutup:
+    :desimal: z = (x - 1.0) / (x + 1.0);
+    :desimal: z2 = z * z;
+    :desimal: suku = z;
+    :desimal: jumlah = 0.0;
+    ulang i dari 0 sampai 20:
+        ubah jumlah = jumlah + suku / jadi_desimal(2 * i + 1);
+        ubah suku = suku * z2;
+    :tutup:
+    :kembalikan: 2.0 * jumlah + jadi_desimal(k) * 0.693147180559945;
+:tutup:
+:fungsi :desimal: des_sin(:desimal: x):
+    :desimal: dua_pi = 6.28318530717959;
+    ubah x = x - dua_pi * jadi_desimal(jadi_bulat(x / dua_pi));
+    :jika x lebih dari 3.14159265358979:
+        ubah x = x - dua_pi;
+    :tutup:
+    :jika x kurang dari 0.0 - 3.14159265358979:
+        ubah x = x + dua_pi;
+    :tutup:
+    :desimal: x2 = x * x;
+    :desimal: suku = x;
+    :desimal: jumlah = x;
+    ulang i dari 1 sampai 14:
+        ubah suku = 0.0 - suku * x2 / jadi_desimal((2 * i) * (2 * i + 1));
+        ubah jumlah = jumlah + suku;
+    :tutup:
+    :kembalikan: jumlah;
+:tutup:
+:fungsi :desimal: des_cos(:desimal: x):
+    :kembalikan: des_sin(x + 1.57079632679490);
+:tutup:
+:fungsi :desimal: des_tanh(:desimal: x):
+    :jika x lebih dari 20.0:
+        :kembalikan: 1.0;
+    :tutup:
+    :jika x kurang dari 0.0 - 20.0:
+        :kembalikan: 0.0 - 1.0;
+    :tutup:
+    :desimal: e = des_eksp(2.0 * x);
+    :kembalikan: (e - 1.0) / (e + 1.0);
+:tutup:
+:fungsi :desimal: des_sigmoid(:desimal: x):
+    :kembalikan: 1.0 / (1.0 + des_eksp(0.0 - x));
+:tutup:
