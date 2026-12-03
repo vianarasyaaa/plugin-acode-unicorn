@@ -8,6 +8,8 @@ tolong nantiin update selanjutnyaa yaa
 
 ---
 
+cara make nya, download Zip nya terus masuk acode, plugin, tambahin di lokal, pencet atas bagian folder, lalu cari file Zip ini
+
 keadaan
 
 ternyata aku kira plugin acode itu biasa aja, ternyata lebih rumit dari aku bayangkan aowkwkwkw
